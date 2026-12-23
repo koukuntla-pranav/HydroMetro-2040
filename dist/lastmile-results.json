@@ -1,0 +1,6494 @@
+{
+  "version": "0.3.4",
+  "runtimeMs": 1263.336861,
+  "results": [
+    {
+      "network": "Phase I",
+      "period": "Weekday morning",
+      "scenario": "Existing access",
+      "metro": 1194.9073981735505,
+      "avgTime": 60.98057045143928,
+      "job60": 6.479096784317093,
+      "roadHr": 13289.860487729808,
+      "auto": 10.51341044228208,
+      "private": 16352.211089948643,
+      "feederRoad": 12.44479594529788,
+      "access5": 0,
+      "access10": 0,
+      "eligible": 1,
+      "capex": 0,
+      "footCapex": 0,
+      "skyCapex": 0,
+      "feederCapex": 0,
+      "footMaintenance": 0,
+      "skyMaintenance": 0,
+      "feederMaintenance": 0,
+      "feederOperating": 0,
+      "maintenance": 0,
+      "annualOpex": 0,
+      "personMinutes": 1180583.8439398657,
+      "totalTrips": 19360.000000000022,
+      "conservation": -9.094947017729282e-11,
+      "matched": 58.07758480173214,
+      "shopping": {
+        "total": 774.3999999999986,
+        "rail": 70.37778051535922,
+        "minutes": 46404.34330789302
+      },
+      "links": [
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 10.114224376767904,
+            "f": 0,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "km": 0.6085668282575928,
+            "gen": 10.114224376767904
+          }
+        }
+      ],
+      "deltaMetro": 0,
+      "meanMinutesSaved": 0,
+      "personHoursSaved": 0,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        }
+      ]
+    },
+    {
+      "network": "Phase I",
+      "period": "Weekday morning",
+      "scenario": "Footpaths",
+      "metro": 1201.4355328776585,
+      "avgTime": 60.968894179609876,
+      "job60": 6.537813166777317,
+      "roadHr": 13284.722383253258,
+      "auto": 10.513301947444555,
+      "private": 16346.235021916822,
+      "feederRoad": 12.519101469730412,
+      "access5": 0,
+      "access10": 1,
+      "eligible": 1,
+      "capex": 0.9,
+      "footCapex": 0.9,
+      "skyCapex": 0,
+      "feederCapex": 0,
+      "footMaintenance": 0.018000000000000002,
+      "skyMaintenance": 0,
+      "feederMaintenance": 0,
+      "feederOperating": 0,
+      "maintenance": 0.018000000000000002,
+      "annualOpex": 0.018000000000000002,
+      "personMinutes": 1180357.7913172485,
+      "totalTrips": 19360.000000000022,
+      "conservation": -8.36735125631094e-11,
+      "matched": 58.07758480173214,
+      "shopping": {
+        "total": 774.3999999999985,
+        "rail": 72.14163470764865,
+        "minutes": 46343.26708078426
+      },
+      "links": [
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 7,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7
+          }
+        }
+      ],
+      "deltaMetro": 6.52813470410797,
+      "meanMinutesSaved": 0.01167627182940123,
+      "personHoursSaved": 3.7675437102870393,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        }
+      ]
+    },
+    {
+      "network": "Phase I",
+      "period": "Weekday morning",
+      "scenario": "Footpaths + feeders",
+      "metro": 1201.4355328776585,
+      "avgTime": 60.968894179609876,
+      "job60": 6.537813166777317,
+      "roadHr": 13284.722383253258,
+      "auto": 10.513301947444555,
+      "private": 16346.235021916822,
+      "feederRoad": 12.519101469730412,
+      "access5": 0,
+      "access10": 1,
+      "eligible": 1,
+      "capex": 0.9,
+      "footCapex": 0.9,
+      "skyCapex": 0,
+      "feederCapex": 0,
+      "footMaintenance": 0.018000000000000002,
+      "skyMaintenance": 0,
+      "feederMaintenance": 0,
+      "feederOperating": 0,
+      "maintenance": 0.018000000000000002,
+      "annualOpex": 0.018000000000000002,
+      "personMinutes": 1180357.7913172485,
+      "totalTrips": 19360.000000000022,
+      "conservation": -8.36735125631094e-11,
+      "matched": 58.07758480173214,
+      "shopping": {
+        "total": 774.3999999999985,
+        "rail": 72.14163470764865,
+        "minutes": 46343.26708078426
+      },
+      "links": [
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 7,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7
+          }
+        }
+      ],
+      "deltaMetro": 6.52813470410797,
+      "meanMinutesSaved": 0.01167627182940123,
+      "personHoursSaved": 3.7675437102870393,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        }
+      ]
+    },
+    {
+      "network": "Phase I",
+      "period": "Weekday morning",
+      "scenario": "Skywalks",
+      "metro": 1202.6323715420751,
+      "avgTime": 60.966604543778395,
+      "job60": 6.537813166777317,
+      "roadHr": 13283.79446766208,
+      "auto": 10.513279409941434,
+      "private": 16345.14070626225,
+      "feederRoad": 12.533481503208689,
+      "access5": 0,
+      "access10": 1,
+      "eligible": 1,
+      "capex": 14.15,
+      "footCapex": 0.9,
+      "skyCapex": 13.25,
+      "feederCapex": 0,
+      "footMaintenance": 0.018000000000000002,
+      "skyMaintenance": 0.33125000000000004,
+      "feederMaintenance": 0,
+      "feederOperating": 0,
+      "maintenance": 0.34925000000000006,
+      "annualOpex": 0.34925000000000006,
+      "personMinutes": 1180313.463967551,
+      "totalTrips": 19360.000000000022,
+      "conservation": -8.36735125631094e-11,
+      "matched": 58.07758480173214,
+      "shopping": {
+        "total": 774.3999999999983,
+        "rail": 72.4650126349307,
+        "minutes": 46331.290448359665
+      },
+      "links": [
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 6.5,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 6.5
+          }
+        }
+      ],
+      "deltaMetro": 7.724973368524616,
+      "meanMinutesSaved": 0.013965907660882237,
+      "personHoursSaved": 4.506332871911582,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 14.15,
+          "privateCapex": 0,
+          "publicCapex": 14.15,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.34925000000000006
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 14.15,
+          "privateCapex": 3.3125,
+          "publicCapex": 10.8375,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0.08281250000000001,
+          "publicAnnualOpex": 0.26643750000000005
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 14.15,
+          "privateCapex": 6.625,
+          "publicCapex": 7.525,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0.16562500000000002,
+          "publicAnnualOpex": 0.18362500000000004
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 14.15,
+          "privateCapex": 9.9375,
+          "publicCapex": 4.2125,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0.24843750000000003,
+          "publicAnnualOpex": 0.10081250000000003
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 14.15,
+          "privateCapex": 13.25,
+          "publicCapex": 0.9000000000000004,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0.33125000000000004,
+          "publicAnnualOpex": 0.018000000000000016
+        }
+      ]
+    },
+    {
+      "network": "Phase I",
+      "period": "Weekday morning",
+      "scenario": "Skywalks + feeders",
+      "metro": 1202.6323715420751,
+      "avgTime": 60.966604543778395,
+      "job60": 6.537813166777317,
+      "roadHr": 13283.79446766208,
+      "auto": 10.513279409941434,
+      "private": 16345.14070626225,
+      "feederRoad": 12.533481503208689,
+      "access5": 0,
+      "access10": 1,
+      "eligible": 1,
+      "capex": 14.15,
+      "footCapex": 0.9,
+      "skyCapex": 13.25,
+      "feederCapex": 0,
+      "footMaintenance": 0.018000000000000002,
+      "skyMaintenance": 0.33125000000000004,
+      "feederMaintenance": 0,
+      "feederOperating": 0,
+      "maintenance": 0.34925000000000006,
+      "annualOpex": 0.34925000000000006,
+      "personMinutes": 1180313.463967551,
+      "totalTrips": 19360.000000000022,
+      "conservation": -8.36735125631094e-11,
+      "matched": 58.07758480173214,
+      "shopping": {
+        "total": 774.3999999999983,
+        "rail": 72.4650126349307,
+        "minutes": 46331.290448359665
+      },
+      "links": [
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 6.5,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 6.5
+          }
+        }
+      ],
+      "deltaMetro": 7.724973368524616,
+      "meanMinutesSaved": 0.013965907660882237,
+      "personHoursSaved": 4.506332871911582,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 14.15,
+          "privateCapex": 0,
+          "publicCapex": 14.15,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.34925000000000006
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 14.15,
+          "privateCapex": 3.3125,
+          "publicCapex": 10.8375,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0.08281250000000001,
+          "publicAnnualOpex": 0.26643750000000005
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 14.15,
+          "privateCapex": 6.625,
+          "publicCapex": 7.525,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0.16562500000000002,
+          "publicAnnualOpex": 0.18362500000000004
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 14.15,
+          "privateCapex": 9.9375,
+          "publicCapex": 4.2125,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0.24843750000000003,
+          "publicAnnualOpex": 0.10081250000000003
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 14.15,
+          "privateCapex": 13.25,
+          "publicCapex": 0.9000000000000004,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0.33125000000000004,
+          "publicAnnualOpex": 0.018000000000000016
+        }
+      ]
+    },
+    {
+      "network": "Phase I",
+      "period": "Weekday evening",
+      "scenario": "Existing access",
+      "metro": 1529.3455469044977,
+      "avgTime": 67.15970801362081,
+      "job60": 5.975995090926497,
+      "roadHr": 14888.250961568732,
+      "auto": 8.534545414258186,
+      "private": 16319.413754757023,
+      "feederRoad": 17.122679358112414,
+      "access5": 0,
+      "access10": 0,
+      "eligible": 1,
+      "capex": 0,
+      "footCapex": 0,
+      "skyCapex": 0,
+      "feederCapex": 0,
+      "footMaintenance": 0,
+      "skyMaintenance": 0,
+      "feederMaintenance": 0,
+      "feederOperating": 0,
+      "maintenance": 0,
+      "annualOpex": 0,
+      "personMinutes": 1300211.9471436956,
+      "totalTrips": 19359.99999999995,
+      "conservation": -3.637978807091713e-12,
+      "matched": 50.164518157705885,
+      "shopping": {
+        "total": 2516.799999999997,
+        "rail": 278.98108470226197,
+        "minutes": 165767.4401389812
+      },
+      "links": [
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 10.114224376767904,
+            "f": 0,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "km": 0.6085668282575928,
+            "gen": 10.114224376767904
+          }
+        }
+      ],
+      "deltaMetro": 0,
+      "meanMinutesSaved": 0,
+      "personHoursSaved": 0,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        }
+      ]
+    },
+    {
+      "network": "Phase I",
+      "period": "Weekday evening",
+      "scenario": "Footpaths",
+      "metro": 1538.0541743069225,
+      "avgTime": 67.13790874624704,
+      "job60": 6.034711473386721,
+      "roadHr": 14880.842771163007,
+      "auto": 8.534353067249887,
+      "private": 16311.338409145137,
+      "feederRoad": 17.250358374540458,
+      "access5": 0,
+      "access10": 1,
+      "eligible": 1,
+      "capex": 0.9,
+      "footCapex": 0.9,
+      "skyCapex": 0,
+      "feederCapex": 0,
+      "footMaintenance": 0.018000000000000002,
+      "skyMaintenance": 0,
+      "feederMaintenance": 0,
+      "feederOperating": 0,
+      "maintenance": 0.018000000000000002,
+      "annualOpex": 0.018000000000000002,
+      "personMinutes": 1299789.913327339,
+      "totalTrips": 19359.99999999995,
+      "conservation": -3.637978807091713e-12,
+      "matched": 50.164518157705885,
+      "shopping": {
+        "total": 2516.799999999997,
+        "rail": 284.1922634062953,
+        "minutes": 165514.8716992173
+      },
+      "links": [
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 7,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7
+          }
+        }
+      ],
+      "deltaMetro": 8.708627402424781,
+      "meanMinutesSaved": 0.021799267373779685,
+      "personHoursSaved": 7.033896939274078,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        }
+      ]
+    },
+    {
+      "network": "Phase I",
+      "period": "Weekday evening",
+      "scenario": "Footpaths + feeders",
+      "metro": 1538.0541743069225,
+      "avgTime": 67.13790874624704,
+      "job60": 6.034711473386721,
+      "roadHr": 14880.842771163007,
+      "auto": 8.534353067249887,
+      "private": 16311.338409145137,
+      "feederRoad": 17.250358374540458,
+      "access5": 0,
+      "access10": 1,
+      "eligible": 1,
+      "capex": 0.9,
+      "footCapex": 0.9,
+      "skyCapex": 0,
+      "feederCapex": 0,
+      "footMaintenance": 0.018000000000000002,
+      "skyMaintenance": 0,
+      "feederMaintenance": 0,
+      "feederOperating": 0,
+      "maintenance": 0.018000000000000002,
+      "annualOpex": 0.018000000000000002,
+      "personMinutes": 1299789.913327339,
+      "totalTrips": 19359.99999999995,
+      "conservation": -3.637978807091713e-12,
+      "matched": 50.164518157705885,
+      "shopping": {
+        "total": 2516.799999999997,
+        "rail": 284.1922634062953,
+        "minutes": 165514.8716992173
+      },
+      "links": [
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 7,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7
+          }
+        }
+      ],
+      "deltaMetro": 8.708627402424781,
+      "meanMinutesSaved": 0.021799267373779685,
+      "personHoursSaved": 7.033896939274078,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        }
+      ]
+    },
+    {
+      "network": "Phase I",
+      "period": "Weekday evening",
+      "scenario": "Skywalks",
+      "metro": 1539.650647918703,
+      "avgTime": 67.13373159930855,
+      "job60": 6.034711473386721,
+      "roadHr": 14879.506554402453,
+      "auto": 8.534313206981205,
+      "private": 16309.860076729294,
+      "feederRoad": 17.27447353702279,
+      "access5": 0,
+      "access10": 1,
+      "eligible": 1,
+      "capex": 14.15,
+      "footCapex": 0.9,
+      "skyCapex": 13.25,
+      "feederCapex": 0,
+      "footMaintenance": 0.018000000000000002,
+      "skyMaintenance": 0.33125000000000004,
+      "feederMaintenance": 0,
+      "feederOperating": 0,
+      "maintenance": 0.34925000000000006,
+      "annualOpex": 0.34925000000000006,
+      "personMinutes": 1299709.04376261,
+      "totalTrips": 19359.99999999995,
+      "conservation": -3.637978807091713e-12,
+      "matched": 50.164518157705885,
+      "shopping": {
+        "total": 2516.799999999997,
+        "rail": 285.1475698655492,
+        "minutes": 165466.47496349757
+      },
+      "links": [
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 6.5,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 6.5
+          }
+        }
+      ],
+      "deltaMetro": 10.30510101420532,
+      "meanMinutesSaved": 0.025976414312268048,
+      "personHoursSaved": 8.381723018091483,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 14.15,
+          "privateCapex": 0,
+          "publicCapex": 14.15,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.34925000000000006
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 14.15,
+          "privateCapex": 3.3125,
+          "publicCapex": 10.8375,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0.08281250000000001,
+          "publicAnnualOpex": 0.26643750000000005
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 14.15,
+          "privateCapex": 6.625,
+          "publicCapex": 7.525,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0.16562500000000002,
+          "publicAnnualOpex": 0.18362500000000004
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 14.15,
+          "privateCapex": 9.9375,
+          "publicCapex": 4.2125,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0.24843750000000003,
+          "publicAnnualOpex": 0.10081250000000003
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 14.15,
+          "privateCapex": 13.25,
+          "publicCapex": 0.9000000000000004,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0.33125000000000004,
+          "publicAnnualOpex": 0.018000000000000016
+        }
+      ]
+    },
+    {
+      "network": "Phase I",
+      "period": "Weekday evening",
+      "scenario": "Skywalks + feeders",
+      "metro": 1539.650647918703,
+      "avgTime": 67.13373159930855,
+      "job60": 6.034711473386721,
+      "roadHr": 14879.506554402453,
+      "auto": 8.534313206981205,
+      "private": 16309.860076729294,
+      "feederRoad": 17.27447353702279,
+      "access5": 0,
+      "access10": 1,
+      "eligible": 1,
+      "capex": 14.15,
+      "footCapex": 0.9,
+      "skyCapex": 13.25,
+      "feederCapex": 0,
+      "footMaintenance": 0.018000000000000002,
+      "skyMaintenance": 0.33125000000000004,
+      "feederMaintenance": 0,
+      "feederOperating": 0,
+      "maintenance": 0.34925000000000006,
+      "annualOpex": 0.34925000000000006,
+      "personMinutes": 1299709.04376261,
+      "totalTrips": 19359.99999999995,
+      "conservation": -3.637978807091713e-12,
+      "matched": 50.164518157705885,
+      "shopping": {
+        "total": 2516.799999999997,
+        "rail": 285.1475698655492,
+        "minutes": 165466.47496349757
+      },
+      "links": [
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 6.5,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 6.5
+          }
+        }
+      ],
+      "deltaMetro": 10.30510101420532,
+      "meanMinutesSaved": 0.025976414312268048,
+      "personHoursSaved": 8.381723018091483,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 14.15,
+          "privateCapex": 0,
+          "publicCapex": 14.15,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.34925000000000006
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 14.15,
+          "privateCapex": 3.3125,
+          "publicCapex": 10.8375,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0.08281250000000001,
+          "publicAnnualOpex": 0.26643750000000005
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 14.15,
+          "privateCapex": 6.625,
+          "publicCapex": 7.525,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0.16562500000000002,
+          "publicAnnualOpex": 0.18362500000000004
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 14.15,
+          "privateCapex": 9.9375,
+          "publicCapex": 4.2125,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0.24843750000000003,
+          "publicAnnualOpex": 0.10081250000000003
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 14.15,
+          "privateCapex": 13.25,
+          "publicCapex": 0.9000000000000004,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0.33125000000000004,
+          "publicAnnualOpex": 0.018000000000000016
+        }
+      ]
+    },
+    {
+      "network": "Phase I",
+      "period": "Weekend afternoon",
+      "scenario": "Existing access",
+      "metro": 748.4742545628636,
+      "avgTime": 53.41602066430899,
+      "job60": 6.922757975720966,
+      "roadHr": 7933.434040970594,
+      "auto": 5.848619521947241,
+      "private": 11607.526148370935,
+      "feederRoad": 7.091498619218151,
+      "access5": 0,
+      "access10": 0,
+      "eligible": 1,
+      "capex": 0,
+      "footCapex": 0,
+      "skyCapex": 0,
+      "feederCapex": 0,
+      "footMaintenance": 0,
+      "skyMaintenance": 0,
+      "feederMaintenance": 0,
+      "feederOperating": 0,
+      "maintenance": 0,
+      "annualOpex": 0,
+      "personMinutes": 744576.5952439338,
+      "totalTrips": 13939.199999999963,
+      "conservation": 2.546585164964199e-11,
+      "matched": 41.11241542441648,
+      "shopping": {
+        "total": 4181.759999999989,
+        "rail": 273.531520685475,
+        "minutes": 222197.48509509544
+      },
+      "links": [
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 10.114224376767904,
+            "f": 0,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "km": 0.6085668282575928,
+            "gen": 10.114224376767904
+          }
+        }
+      ],
+      "deltaMetro": 0,
+      "meanMinutesSaved": 0,
+      "personHoursSaved": 0,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        }
+      ]
+    },
+    {
+      "network": "Phase I",
+      "period": "Weekend afternoon",
+      "scenario": "Footpaths",
+      "metro": 757.1186265806388,
+      "avgTime": 53.4042597453553,
+      "job60": 6.981474358181192,
+      "roadHr": 7927.329162985586,
+      "auto": 5.848512079700157,
+      "private": 11599.763820882428,
+      "feederRoad": 7.1597793858054715,
+      "access5": 0,
+      "access10": 1,
+      "eligible": 1,
+      "capex": 0.9,
+      "footCapex": 0.9,
+      "skyCapex": 0,
+      "feederCapex": 0,
+      "footMaintenance": 0.018000000000000002,
+      "skyMaintenance": 0,
+      "feederMaintenance": 0,
+      "feederOperating": 0,
+      "maintenance": 0.018000000000000002,
+      "annualOpex": 0.018000000000000002,
+      "personMinutes": 744412.6574424546,
+      "totalTrips": 13939.199999999963,
+      "conservation": 2.7284841053187847e-11,
+      "matched": 41.11241542441648,
+      "shopping": {
+        "total": 4181.759999999989,
+        "rail": 281.3579177854762,
+        "minutes": 222049.05943442494
+      },
+      "links": [
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 7,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7
+          }
+        }
+      ],
+      "deltaMetro": 8.64437201777514,
+      "meanMinutesSaved": 0.011760918953690691,
+      "personHoursSaved": 2.732296691320759,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        }
+      ]
+    },
+    {
+      "network": "Phase I",
+      "period": "Weekend afternoon",
+      "scenario": "Footpaths + feeders",
+      "metro": 757.1186265806388,
+      "avgTime": 53.4042597453553,
+      "job60": 6.981474358181192,
+      "roadHr": 7927.329162985586,
+      "auto": 5.848512079700157,
+      "private": 11599.763820882428,
+      "feederRoad": 7.1597793858054715,
+      "access5": 0,
+      "access10": 1,
+      "eligible": 1,
+      "capex": 0.9,
+      "footCapex": 0.9,
+      "skyCapex": 0,
+      "feederCapex": 0,
+      "footMaintenance": 0.018000000000000002,
+      "skyMaintenance": 0,
+      "feederMaintenance": 0,
+      "feederOperating": 0,
+      "maintenance": 0.018000000000000002,
+      "annualOpex": 0.018000000000000002,
+      "personMinutes": 744412.6574424546,
+      "totalTrips": 13939.199999999963,
+      "conservation": 2.7284841053187847e-11,
+      "matched": 41.11241542441648,
+      "shopping": {
+        "total": 4181.759999999989,
+        "rail": 281.3579177854762,
+        "minutes": 222049.05943442494
+      },
+      "links": [
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 7,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7
+          }
+        }
+      ],
+      "deltaMetro": 8.64437201777514,
+      "meanMinutesSaved": 0.011760918953690691,
+      "personHoursSaved": 2.732296691320759,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        }
+      ]
+    },
+    {
+      "network": "Phase I",
+      "period": "Weekend afternoon",
+      "scenario": "Skywalks",
+      "metro": 758.7188973961144,
+      "avgTime": 53.40179984943946,
+      "job60": 6.981474358181192,
+      "roadHr": 7926.213398359788,
+      "auto": 5.848489716188699,
+      "private": 11598.328183925438,
+      "feederRoad": 7.173332355716104,
+      "access5": 0,
+      "access10": 1,
+      "eligible": 1,
+      "capex": 14.15,
+      "footCapex": 0.9,
+      "skyCapex": 13.25,
+      "feederCapex": 0,
+      "footMaintenance": 0.018000000000000002,
+      "skyMaintenance": 0.33125000000000004,
+      "feederMaintenance": 0,
+      "feederOperating": 0,
+      "maintenance": 0.34925000000000006,
+      "annualOpex": 0.34925000000000006,
+      "personMinutes": 744378.3684613046,
+      "totalTrips": 13939.199999999963,
+      "conservation": 2.9103830456733704e-11,
+      "matched": 41.11241542441648,
+      "shopping": {
+        "total": 4181.75999999999,
+        "rail": 282.80676233365995,
+        "minutes": 222018.01495535258
+      },
+      "links": [
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 6.5,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 6.5
+          }
+        }
+      ],
+      "deltaMetro": 10.244642833250737,
+      "meanMinutesSaved": 0.014220814869524645,
+      "personHoursSaved": 3.303779710487773,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 14.15,
+          "privateCapex": 0,
+          "publicCapex": 14.15,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.34925000000000006
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 14.15,
+          "privateCapex": 3.3125,
+          "publicCapex": 10.8375,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0.08281250000000001,
+          "publicAnnualOpex": 0.26643750000000005
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 14.15,
+          "privateCapex": 6.625,
+          "publicCapex": 7.525,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0.16562500000000002,
+          "publicAnnualOpex": 0.18362500000000004
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 14.15,
+          "privateCapex": 9.9375,
+          "publicCapex": 4.2125,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0.24843750000000003,
+          "publicAnnualOpex": 0.10081250000000003
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 14.15,
+          "privateCapex": 13.25,
+          "publicCapex": 0.9000000000000004,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0.33125000000000004,
+          "publicAnnualOpex": 0.018000000000000016
+        }
+      ]
+    },
+    {
+      "network": "Phase I",
+      "period": "Weekend afternoon",
+      "scenario": "Skywalks + feeders",
+      "metro": 758.7188973961144,
+      "avgTime": 53.40179984943946,
+      "job60": 6.981474358181192,
+      "roadHr": 7926.213398359788,
+      "auto": 5.848489716188699,
+      "private": 11598.328183925438,
+      "feederRoad": 7.173332355716104,
+      "access5": 0,
+      "access10": 1,
+      "eligible": 1,
+      "capex": 14.15,
+      "footCapex": 0.9,
+      "skyCapex": 13.25,
+      "feederCapex": 0,
+      "footMaintenance": 0.018000000000000002,
+      "skyMaintenance": 0.33125000000000004,
+      "feederMaintenance": 0,
+      "feederOperating": 0,
+      "maintenance": 0.34925000000000006,
+      "annualOpex": 0.34925000000000006,
+      "personMinutes": 744378.3684613046,
+      "totalTrips": 13939.199999999963,
+      "conservation": 2.9103830456733704e-11,
+      "matched": 41.11241542441648,
+      "shopping": {
+        "total": 4181.75999999999,
+        "rail": 282.80676233365995,
+        "minutes": 222018.01495535258
+      },
+      "links": [
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 6.5,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 6.5
+          }
+        }
+      ],
+      "deltaMetro": 10.244642833250737,
+      "meanMinutesSaved": 0.014220814869524645,
+      "personHoursSaved": 3.303779710487773,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 14.15,
+          "privateCapex": 0,
+          "publicCapex": 14.15,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.34925000000000006
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 14.15,
+          "privateCapex": 3.3125,
+          "publicCapex": 10.8375,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0.08281250000000001,
+          "publicAnnualOpex": 0.26643750000000005
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 14.15,
+          "privateCapex": 6.625,
+          "publicCapex": 7.525,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0.16562500000000002,
+          "publicAnnualOpex": 0.18362500000000004
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 14.15,
+          "privateCapex": 9.9375,
+          "publicCapex": 4.2125,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0.24843750000000003,
+          "publicAnnualOpex": 0.10081250000000003
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 14.15,
+          "privateCapex": 13.25,
+          "publicCapex": 0.9000000000000004,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0.33125000000000004,
+          "publicAnnualOpex": 0.018000000000000016
+        }
+      ]
+    },
+    {
+      "network": "Phase I",
+      "period": "Weekend evening",
+      "scenario": "Existing access",
+      "metro": 1125.5054809339458,
+      "avgTime": 60.97980292925762,
+      "job60": 6.479096784317093,
+      "roadHr": 10430.27339584796,
+      "auto": 5.199684392585629,
+      "private": 12950.842072825502,
+      "feederRoad": 11.40306568497503,
+      "access5": 0,
+      "access10": 0,
+      "eligible": 1,
+      "capex": 0,
+      "footCapex": 0,
+      "skyCapex": 0,
+      "feederCapex": 0,
+      "footMaintenance": 0,
+      "skyMaintenance": 0,
+      "feederMaintenance": 0,
+      "feederOperating": 0,
+      "maintenance": 0,
+      "annualOpex": 0,
+      "personMinutes": 944455.1877683396,
+      "totalTrips": 15487.99999999996,
+      "conservation": 5.275069270282984e-11,
+      "matched": 37.01364913914551,
+      "shopping": {
+        "total": 4956.159999999994,
+        "rail": 458.74600124834706,
+        "minutes": 298722.826237404
+      },
+      "links": [
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 10.114224376767904,
+            "f": 0,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "km": 0.6085668282575928,
+            "gen": 10.114224376767904
+          }
+        }
+      ],
+      "deltaMetro": 0,
+      "meanMinutesSaved": 0,
+      "personHoursSaved": 0,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        }
+      ]
+    },
+    {
+      "network": "Phase I",
+      "period": "Weekend evening",
+      "scenario": "Footpaths",
+      "metro": 1134.6915134774108,
+      "avgTime": 60.95850418317913,
+      "job60": 6.537813166777317,
+      "roadHr": 10422.988600562503,
+      "auto": 5.199528160100137,
+      "private": 12942.421819017369,
+      "feederRoad": 11.510508797814008,
+      "access5": 0,
+      "access10": 1,
+      "eligible": 1,
+      "capex": 0.9,
+      "footCapex": 0.9,
+      "skyCapex": 0,
+      "feederCapex": 0,
+      "footMaintenance": 0.018000000000000002,
+      "skyMaintenance": 0,
+      "feederMaintenance": 0,
+      "feederOperating": 0,
+      "maintenance": 0.018000000000000002,
+      "annualOpex": 0.018000000000000002,
+      "personMinutes": 944125.3127890759,
+      "totalTrips": 15487.99999999996,
+      "conservation": 4.9112713895738125e-11,
+      "matched": 37.01364913914551,
+      "shopping": {
+        "total": 4956.159999999998,
+        "rail": 467.2386188971746,
+        "minutes": 298417.85254208115
+      },
+      "links": [
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 7,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7
+          }
+        }
+      ],
+      "deltaMetro": 9.18603254346499,
+      "meanMinutesSaved": 0.021298746078493025,
+      "personHoursSaved": 5.497916321062561,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        }
+      ]
+    },
+    {
+      "network": "Phase I",
+      "period": "Weekend evening",
+      "scenario": "Footpaths + feeders",
+      "metro": 1134.6915134774108,
+      "avgTime": 60.95850418317913,
+      "job60": 6.537813166777317,
+      "roadHr": 10422.988600562503,
+      "auto": 5.199528160100137,
+      "private": 12942.421819017369,
+      "feederRoad": 11.510508797814008,
+      "access5": 0,
+      "access10": 1,
+      "eligible": 1,
+      "capex": 0.9,
+      "footCapex": 0.9,
+      "skyCapex": 0,
+      "feederCapex": 0,
+      "footMaintenance": 0.018000000000000002,
+      "skyMaintenance": 0,
+      "feederMaintenance": 0,
+      "feederOperating": 0,
+      "maintenance": 0.018000000000000002,
+      "annualOpex": 0.018000000000000002,
+      "personMinutes": 944125.3127890759,
+      "totalTrips": 15487.99999999996,
+      "conservation": 4.9112713895738125e-11,
+      "matched": 37.01364913914551,
+      "shopping": {
+        "total": 4956.159999999998,
+        "rail": 467.2386188971746,
+        "minutes": 298417.85254208115
+      },
+      "links": [
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 7,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7
+          }
+        }
+      ],
+      "deltaMetro": 9.18603254346499,
+      "meanMinutesSaved": 0.021298746078493025,
+      "personHoursSaved": 5.497916321062561,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 0.9,
+          "privateCapex": 0,
+          "publicCapex": 0.9,
+          "annualProjectOpex": 0.018000000000000002,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.018000000000000002
+        }
+      ]
+    },
+    {
+      "network": "Phase I",
+      "period": "Weekend evening",
+      "scenario": "Skywalks",
+      "metro": 1136.3753299531986,
+      "avgTime": 60.954339988439315,
+      "job60": 6.537813166777317,
+      "roadHr": 10421.673368474623,
+      "auto": 5.199495713110732,
+      "private": 12940.880238953792,
+      "feederRoad": 11.53125629557432,
+      "access5": 0,
+      "access10": 1,
+      "eligible": 1,
+      "capex": 14.15,
+      "footCapex": 0.9,
+      "skyCapex": 13.25,
+      "feederCapex": 0,
+      "footMaintenance": 0.018000000000000002,
+      "skyMaintenance": 0.33125000000000004,
+      "feederMaintenance": 0,
+      "feederOperating": 0,
+      "maintenance": 0.34925000000000006,
+      "annualOpex": 0.34925000000000006,
+      "personMinutes": 944060.8177409457,
+      "totalTrips": 15487.99999999996,
+      "conservation": 4.9112713895738125e-11,
+      "matched": 37.01364913914551,
+      "shopping": {
+        "total": 4956.159999999996,
+        "rail": 468.79533139191136,
+        "minutes": 298358.22603173763
+      },
+      "links": [
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 6.5,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 6.5
+          }
+        }
+      ],
+      "deltaMetro": 10.869849019252797,
+      "meanMinutesSaved": 0.0254629408183078,
+      "personHoursSaved": 6.572833789898626,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 14.15,
+          "privateCapex": 0,
+          "publicCapex": 14.15,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.34925000000000006
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 14.15,
+          "privateCapex": 3.3125,
+          "publicCapex": 10.8375,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0.08281250000000001,
+          "publicAnnualOpex": 0.26643750000000005
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 14.15,
+          "privateCapex": 6.625,
+          "publicCapex": 7.525,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0.16562500000000002,
+          "publicAnnualOpex": 0.18362500000000004
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 14.15,
+          "privateCapex": 9.9375,
+          "publicCapex": 4.2125,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0.24843750000000003,
+          "publicAnnualOpex": 0.10081250000000003
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 14.15,
+          "privateCapex": 13.25,
+          "publicCapex": 0.9000000000000004,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0.33125000000000004,
+          "publicAnnualOpex": 0.018000000000000016
+        }
+      ]
+    },
+    {
+      "network": "Phase I",
+      "period": "Weekend evening",
+      "scenario": "Skywalks + feeders",
+      "metro": 1136.3753299531986,
+      "avgTime": 60.954339988439315,
+      "job60": 6.537813166777317,
+      "roadHr": 10421.673368474623,
+      "auto": 5.199495713110732,
+      "private": 12940.880238953792,
+      "feederRoad": 11.53125629557432,
+      "access5": 0,
+      "access10": 1,
+      "eligible": 1,
+      "capex": 14.15,
+      "footCapex": 0.9,
+      "skyCapex": 13.25,
+      "feederCapex": 0,
+      "footMaintenance": 0.018000000000000002,
+      "skyMaintenance": 0.33125000000000004,
+      "feederMaintenance": 0,
+      "feederOperating": 0,
+      "maintenance": 0.34925000000000006,
+      "annualOpex": 0.34925000000000006,
+      "personMinutes": 944060.8177409457,
+      "totalTrips": 15487.99999999996,
+      "conservation": 4.9112713895738125e-11,
+      "matched": 37.01364913914551,
+      "shopping": {
+        "total": 4956.159999999996,
+        "rail": 468.79533139191136,
+        "minutes": 298358.22603173763
+      },
+      "links": [
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 6.5,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 6.5
+          }
+        }
+      ],
+      "deltaMetro": 10.869849019252797,
+      "meanMinutesSaved": 0.0254629408183078,
+      "personHoursSaved": 6.572833789898626,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 14.15,
+          "privateCapex": 0,
+          "publicCapex": 14.15,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.34925000000000006
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 14.15,
+          "privateCapex": 3.3125,
+          "publicCapex": 10.8375,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0.08281250000000001,
+          "publicAnnualOpex": 0.26643750000000005
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 14.15,
+          "privateCapex": 6.625,
+          "publicCapex": 7.525,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0.16562500000000002,
+          "publicAnnualOpex": 0.18362500000000004
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 14.15,
+          "privateCapex": 9.9375,
+          "publicCapex": 4.2125,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0.24843750000000003,
+          "publicAnnualOpex": 0.10081250000000003
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 14.15,
+          "privateCapex": 13.25,
+          "publicCapex": 0.9000000000000004,
+          "annualProjectOpex": 0.34925000000000006,
+          "privateAnnualOpex": 0.33125000000000004,
+          "publicAnnualOpex": 0.018000000000000016
+        }
+      ]
+    },
+    {
+      "network": "Phase IV",
+      "period": "Weekday morning",
+      "scenario": "Existing access",
+      "metro": 10064.575479863179,
+      "avgTime": 58.04189952123042,
+      "job60": 33.736071775189075,
+      "roadHr": 4868.519387500221,
+      "auto": 10.086586614548057,
+      "private": 8206.112343140494,
+      "feederRoad": 21.080280397766998,
+      "access5": 0,
+      "access10": 3,
+      "eligible": 9,
+      "capex": 0,
+      "footCapex": 0,
+      "skyCapex": 0,
+      "feederCapex": 0,
+      "footMaintenance": 0,
+      "skyMaintenance": 0,
+      "feederMaintenance": 0,
+      "feederOperating": 0,
+      "maintenance": 0,
+      "annualOpex": 0,
+      "personMinutes": 1123691.1747310222,
+      "totalTrips": 19360.000000000022,
+      "conservation": -5.820766091346741e-11,
+      "matched": 58.07758480173214,
+      "shopping": {
+        "total": 774.3999999999979,
+        "rail": 356.3679379272883,
+        "minutes": 45963.34607704317
+      },
+      "links": [
+        {
+          "n": "Inorbit Mall",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 8.110418545013811,
+            "f": 0,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "km": 0.4582813908760359,
+            "gen": 8.110418545013811
+          }
+        },
+        {
+          "n": "Sarath City Mall",
+          "s": "Kothaguda / Sarath City",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 8.311063404151234,
+            "f": 0,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "km": 0.4733297553113425,
+            "gen": 8.311063404151234
+          }
+        },
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 10.114224376767904,
+            "f": 0,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "km": 0.6085668282575928,
+            "gen": 10.114224376767904
+          }
+        },
+        {
+          "n": "Skyview entrance",
+          "s": "Niloufer / Skyview",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 8.311063404151234,
+            "f": 0,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "km": 0.4733297553113425,
+            "gen": 8.311063404151234
+          }
+        },
+        {
+          "n": "DLF entrance",
+          "s": "DLF Cyber City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 10.114224376767904,
+            "f": 0,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "km": 0.6085668282575928,
+            "gen": 10.114224376767904
+          }
+        },
+        {
+          "n": "HCU campus destination",
+          "s": "HCU Main Gate",
+          "km": 1.4,
+          "sky": false,
+          "access": {
+            "t": 14.595291422437821,
+            "f": 15,
+            "occ": 35,
+            "drive": 7.595291422437821,
+            "mode": "bus",
+            "km": 1.89331902124537,
+            "gen": 23.59529142243782
+          }
+        },
+        {
+          "n": "IIIT campus destination",
+          "s": "IIIT Junction",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 11.917385349377462,
+            "f": 0,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "km": 0.7438039012033096,
+            "gen": 11.917385349377462
+          }
+        },
+        {
+          "n": "Financial District offices",
+          "s": "Financial District",
+          "km": 1.2,
+          "sky": false,
+          "access": {
+            "t": 13.510249790659767,
+            "f": 15,
+            "occ": 35,
+            "drive": 6.510249790659768,
+            "mode": "bus",
+            "km": 1.6228448753528695,
+            "gen": 22.510249790659767
+          }
+        },
+        {
+          "n": "Knowledge City offices",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 11.917385349377462,
+            "f": 0,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "km": 0.7438039012033096,
+            "gen": 11.917385349377462
+          }
+        }
+      ],
+      "deltaMetro": 0,
+      "meanMinutesSaved": 0,
+      "personHoursSaved": 0,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        }
+      ]
+    },
+    {
+      "network": "Phase IV",
+      "period": "Weekday morning",
+      "scenario": "Footpaths",
+      "metro": 10185.435210283318,
+      "avgTime": 58.10891297662066,
+      "job60": 33.548998022024804,
+      "roadHr": 4781.769812821326,
+      "auto": 10.075786282343596,
+      "private": 8096.789502923947,
+      "feederRoad": 7.25351555468303,
+      "access5": 0,
+      "access10": 7,
+      "eligible": 9,
+      "capex": 11.5,
+      "footCapex": 11.5,
+      "skyCapex": 0,
+      "feederCapex": 0,
+      "footMaintenance": 0.23,
+      "skyMaintenance": 0,
+      "feederMaintenance": 0,
+      "feederOperating": 0,
+      "maintenance": 0.23,
+      "annualOpex": 0.23,
+      "personMinutes": 1124988.5552273772,
+      "totalTrips": 19360.000000000022,
+      "conservation": -4.001776687800884e-11,
+      "matched": 58.07758480173214,
+      "shopping": {
+        "total": 774.3999999999999,
+        "rail": 370.28602911418153,
+        "minutes": 45659.81877633913
+      },
+      "links": [
+        {
+          "n": "Inorbit Mall",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 7,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7
+          }
+        },
+        {
+          "n": "Sarath City Mall",
+          "s": "Kothaguda / Sarath City",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 5.666666666666667,
+            "f": 0,
+            "km": 0.35,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 5.666666666666667
+          }
+        },
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 7,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7
+          }
+        },
+        {
+          "n": "Skyview entrance",
+          "s": "Niloufer / Skyview",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 5.666666666666667,
+            "f": 0,
+            "km": 0.35,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 5.666666666666667
+          }
+        },
+        {
+          "n": "DLF entrance",
+          "s": "DLF Cyber City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 7,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7
+          }
+        },
+        {
+          "n": "HCU campus destination",
+          "s": "HCU Main Gate",
+          "km": 1.4,
+          "sky": false,
+          "access": {
+            "t": 19.666666666666668,
+            "f": 0,
+            "km": 1.4,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 19.666666666666668
+          }
+        },
+        {
+          "n": "IIIT campus destination",
+          "s": "IIIT Junction",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 8.333333333333334,
+            "f": 0,
+            "km": 0.55,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 8.333333333333334
+          }
+        },
+        {
+          "n": "Financial District offices",
+          "s": "Financial District",
+          "km": 1.2,
+          "sky": false,
+          "access": {
+            "t": 17,
+            "f": 0,
+            "km": 1.2,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 17
+          }
+        },
+        {
+          "n": "Knowledge City offices",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 8.333333333333334,
+            "f": 0,
+            "km": 0.55,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 8.333333333333334
+          }
+        }
+      ],
+      "deltaMetro": 120.85973042013939,
+      "meanMinutesSaved": -0.06701345539023862,
+      "personHoursSaved": -21.62300827258344,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 11.5,
+          "privateCapex": 0,
+          "publicCapex": 11.5,
+          "annualProjectOpex": 0.23,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.23
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 11.5,
+          "privateCapex": 0,
+          "publicCapex": 11.5,
+          "annualProjectOpex": 0.23,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.23
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 11.5,
+          "privateCapex": 0,
+          "publicCapex": 11.5,
+          "annualProjectOpex": 0.23,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.23
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 11.5,
+          "privateCapex": 0,
+          "publicCapex": 11.5,
+          "annualProjectOpex": 0.23,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.23
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 11.5,
+          "privateCapex": 0,
+          "publicCapex": 11.5,
+          "annualProjectOpex": 0.23,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.23
+        }
+      ]
+    },
+    {
+      "network": "Phase IV",
+      "period": "Weekday morning",
+      "scenario": "Footpaths + feeders",
+      "metro": 10294.197763855329,
+      "avgTime": 57.897612783958465,
+      "job60": 34.421100675205345,
+      "roadHr": 4696.400785059351,
+      "auto": 10.06292678621808,
+      "private": 7997.503768806229,
+      "feederRoad": 41.39856126479761,
+      "access5": 0,
+      "access10": 7,
+      "eligible": 9,
+      "capex": 15.5,
+      "footCapex": 11.5,
+      "skyCapex": 0,
+      "feederCapex": 4,
+      "footMaintenance": 0.23,
+      "skyMaintenance": 0,
+      "feederMaintenance": 0.6,
+      "feederOperating": 1.2045,
+      "maintenance": 0.83,
+      "annualOpex": 2.0345,
+      "personMinutes": 1120897.7834974371,
+      "totalTrips": 19360.000000000022,
+      "conservation": -3.2741809263825417e-11,
+      "matched": 58.07758480173214,
+      "shopping": {
+        "total": 774.3999999999999,
+        "rail": 370.28602911418153,
+        "minutes": 45659.81877633913
+      },
+      "links": [
+        {
+          "n": "Inorbit Mall",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 7,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7
+          }
+        },
+        {
+          "n": "Sarath City Mall",
+          "s": "Kothaguda / Sarath City",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 5.666666666666667,
+            "f": 0,
+            "km": 0.35,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 5.666666666666667
+          }
+        },
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 7,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7
+          }
+        },
+        {
+          "n": "Skyview entrance",
+          "s": "Niloufer / Skyview",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 5.666666666666667,
+            "f": 0,
+            "km": 0.35,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 5.666666666666667
+          }
+        },
+        {
+          "n": "DLF entrance",
+          "s": "DLF Cyber City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 7,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7
+          }
+        },
+        {
+          "n": "HCU campus destination",
+          "s": "HCU Main Gate",
+          "km": 1.4,
+          "sky": false,
+          "access": {
+            "t": 9.6,
+            "f": 5,
+            "km": 1.4,
+            "occ": 20,
+            "drive": 5.6,
+            "mode": "bus",
+            "gen": 12.6
+          }
+        },
+        {
+          "n": "IIIT campus destination",
+          "s": "IIIT Junction",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 8.333333333333334,
+            "f": 0,
+            "km": 0.55,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 8.333333333333334
+          }
+        },
+        {
+          "n": "Financial District offices",
+          "s": "Financial District",
+          "km": 1.2,
+          "sky": false,
+          "access": {
+            "t": 8.8,
+            "f": 5,
+            "km": 1.2,
+            "occ": 20,
+            "drive": 4.8,
+            "mode": "bus",
+            "gen": 11.8
+          }
+        },
+        {
+          "n": "Knowledge City offices",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 8.333333333333334,
+            "f": 0,
+            "km": 0.55,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 8.333333333333334
+          }
+        }
+      ],
+      "deltaMetro": 229.6222839921502,
+      "meanMinutesSaved": 0.14428673727195473,
+      "personHoursSaved": 46.55652055975127,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 15.5,
+          "privateCapex": 0,
+          "publicCapex": 15.5,
+          "annualProjectOpex": 2.0345,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 2.0345
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 15.5,
+          "privateCapex": 0,
+          "publicCapex": 15.5,
+          "annualProjectOpex": 2.0345,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 2.0345
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 15.5,
+          "privateCapex": 0,
+          "publicCapex": 15.5,
+          "annualProjectOpex": 2.0345,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 2.0345
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 15.5,
+          "privateCapex": 0,
+          "publicCapex": 15.5,
+          "annualProjectOpex": 2.0345,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 2.0345
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 15.5,
+          "privateCapex": 0,
+          "publicCapex": 15.5,
+          "annualProjectOpex": 2.0345,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 2.0345
+        }
+      ]
+    },
+    {
+      "network": "Phase IV",
+      "period": "Weekday morning",
+      "scenario": "Skywalks",
+      "metro": 10203.906919994724,
+      "avgTime": 58.08283773309263,
+      "job60": 33.548998022024804,
+      "roadHr": 4769.602234714873,
+      "auto": 10.07420076299314,
+      "private": 8080.14701174804,
+      "feederRoad": 7.234948471162172,
+      "access5": 0,
+      "access10": 7,
+      "eligible": 9,
+      "capex": 104.25,
+      "footCapex": 11.5,
+      "skyCapex": 92.75,
+      "feederCapex": 0,
+      "footMaintenance": 0.23,
+      "skyMaintenance": 2.31875,
+      "feederMaintenance": 0,
+      "feederOperating": 0,
+      "maintenance": 2.54875,
+      "annualOpex": 2.54875,
+      "personMinutes": 1124483.7385126746,
+      "totalTrips": 19360.000000000022,
+      "conservation": -8.003553375601768e-11,
+      "matched": 58.07758480173214,
+      "shopping": {
+        "total": 774.3999999999995,
+        "rail": 374.0217566580395,
+        "minutes": 45557.029532733344
+      },
+      "links": [
+        {
+          "n": "Inorbit Mall",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 6.5,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 6.5
+          }
+        },
+        {
+          "n": "Sarath City Mall",
+          "s": "Kothaguda / Sarath City",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 5.166666666666667,
+            "f": 0,
+            "km": 0.35,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 5.166666666666667
+          }
+        },
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 6.5,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 6.5
+          }
+        },
+        {
+          "n": "Skyview entrance",
+          "s": "Niloufer / Skyview",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 5.166666666666667,
+            "f": 0,
+            "km": 0.35,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 5.166666666666667
+          }
+        },
+        {
+          "n": "DLF entrance",
+          "s": "DLF Cyber City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 6.5,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 6.5
+          }
+        },
+        {
+          "n": "HCU campus destination",
+          "s": "HCU Main Gate",
+          "km": 1.4,
+          "sky": false,
+          "access": {
+            "t": 19.666666666666668,
+            "f": 0,
+            "km": 1.4,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 19.666666666666668
+          }
+        },
+        {
+          "n": "IIIT campus destination",
+          "s": "IIIT Junction",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 7.833333333333334,
+            "f": 0,
+            "km": 0.55,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7.833333333333334
+          }
+        },
+        {
+          "n": "Financial District offices",
+          "s": "Financial District",
+          "km": 1.2,
+          "sky": false,
+          "access": {
+            "t": 17,
+            "f": 0,
+            "km": 1.2,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 17
+          }
+        },
+        {
+          "n": "Knowledge City offices",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 7.833333333333334,
+            "f": 0,
+            "km": 0.55,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7.833333333333334
+          }
+        }
+      ],
+      "deltaMetro": 139.3314401315456,
+      "meanMinutesSaved": -0.040938211862211915,
+      "personHoursSaved": -13.209396360872779,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 104.25,
+          "privateCapex": 0,
+          "publicCapex": 104.25,
+          "annualProjectOpex": 2.54875,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 2.54875
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 104.25,
+          "privateCapex": 23.1875,
+          "publicCapex": 81.0625,
+          "annualProjectOpex": 2.54875,
+          "privateAnnualOpex": 0.5796875,
+          "publicAnnualOpex": 1.9690625000000002
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 104.25,
+          "privateCapex": 46.375,
+          "publicCapex": 57.875,
+          "annualProjectOpex": 2.54875,
+          "privateAnnualOpex": 1.159375,
+          "publicAnnualOpex": 1.389375
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 104.25,
+          "privateCapex": 69.5625,
+          "publicCapex": 34.6875,
+          "annualProjectOpex": 2.54875,
+          "privateAnnualOpex": 1.7390625,
+          "publicAnnualOpex": 0.8096875000000001
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 104.25,
+          "privateCapex": 92.75,
+          "publicCapex": 11.5,
+          "annualProjectOpex": 2.54875,
+          "privateAnnualOpex": 2.31875,
+          "publicAnnualOpex": 0.22999999999999998
+        }
+      ]
+    },
+    {
+      "network": "Phase IV",
+      "period": "Weekday morning",
+      "scenario": "Skywalks + feeders",
+      "metro": 10312.669473566737,
+      "avgTime": 57.87153754043044,
+      "job60": 34.421100675205345,
+      "roadHr": 4684.233206952923,
+      "auto": 10.061341266867625,
+      "private": 7980.861277630323,
+      "feederRoad": 41.37999418127675,
+      "access5": 0,
+      "access10": 7,
+      "eligible": 9,
+      "capex": 108.25,
+      "footCapex": 11.5,
+      "skyCapex": 92.75,
+      "feederCapex": 4,
+      "footMaintenance": 0.23,
+      "skyMaintenance": 2.31875,
+      "feederMaintenance": 0.6,
+      "feederOperating": 1.2045,
+      "maintenance": 3.14875,
+      "annualOpex": 4.35325,
+      "personMinutes": 1120392.9667827345,
+      "totalTrips": 19360.000000000022,
+      "conservation": -6.912159733474255e-11,
+      "matched": 58.07758480173214,
+      "shopping": {
+        "total": 774.3999999999995,
+        "rail": 374.0217566580395,
+        "minutes": 45557.029532733344
+      },
+      "links": [
+        {
+          "n": "Inorbit Mall",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 6.5,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 6.5
+          }
+        },
+        {
+          "n": "Sarath City Mall",
+          "s": "Kothaguda / Sarath City",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 5.166666666666667,
+            "f": 0,
+            "km": 0.35,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 5.166666666666667
+          }
+        },
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 6.5,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 6.5
+          }
+        },
+        {
+          "n": "Skyview entrance",
+          "s": "Niloufer / Skyview",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 5.166666666666667,
+            "f": 0,
+            "km": 0.35,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 5.166666666666667
+          }
+        },
+        {
+          "n": "DLF entrance",
+          "s": "DLF Cyber City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 6.5,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 6.5
+          }
+        },
+        {
+          "n": "HCU campus destination",
+          "s": "HCU Main Gate",
+          "km": 1.4,
+          "sky": false,
+          "access": {
+            "t": 9.6,
+            "f": 5,
+            "km": 1.4,
+            "occ": 20,
+            "drive": 5.6,
+            "mode": "bus",
+            "gen": 12.6
+          }
+        },
+        {
+          "n": "IIIT campus destination",
+          "s": "IIIT Junction",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 7.833333333333334,
+            "f": 0,
+            "km": 0.55,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7.833333333333334
+          }
+        },
+        {
+          "n": "Financial District offices",
+          "s": "Financial District",
+          "km": 1.2,
+          "sky": false,
+          "access": {
+            "t": 8.8,
+            "f": 5,
+            "km": 1.2,
+            "occ": 20,
+            "drive": 4.8,
+            "mode": "bus",
+            "gen": 11.8
+          }
+        },
+        {
+          "n": "Knowledge City offices",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 7.833333333333334,
+            "f": 0,
+            "km": 0.55,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7.833333333333334
+          }
+        }
+      ],
+      "deltaMetro": 248.09399370355823,
+      "meanMinutesSaved": 0.17036198079998144,
+      "personHoursSaved": 54.97013247146194,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 108.25,
+          "privateCapex": 0,
+          "publicCapex": 108.25,
+          "annualProjectOpex": 4.35325,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 4.35325
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 108.25,
+          "privateCapex": 23.1875,
+          "publicCapex": 85.0625,
+          "annualProjectOpex": 4.35325,
+          "privateAnnualOpex": 0.5796875,
+          "publicAnnualOpex": 3.7735625
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 108.25,
+          "privateCapex": 46.375,
+          "publicCapex": 61.875,
+          "annualProjectOpex": 4.35325,
+          "privateAnnualOpex": 1.159375,
+          "publicAnnualOpex": 3.1938750000000002
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 108.25,
+          "privateCapex": 69.5625,
+          "publicCapex": 38.6875,
+          "annualProjectOpex": 4.35325,
+          "privateAnnualOpex": 1.7390625,
+          "publicAnnualOpex": 2.6141875
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 108.25,
+          "privateCapex": 92.75,
+          "publicCapex": 15.5,
+          "annualProjectOpex": 4.35325,
+          "privateAnnualOpex": 2.31875,
+          "publicAnnualOpex": 2.0345
+        }
+      ]
+    },
+    {
+      "network": "Phase IV",
+      "period": "Weekday evening",
+      "scenario": "Existing access",
+      "metro": 11551.310727642449,
+      "avgTime": 60.54323200576943,
+      "job60": 33.07025698163704,
+      "roadHr": 4309.475460428034,
+      "auto": 8.071015437659048,
+      "private": 6963.627174566275,
+      "feederRoad": 25.61393014782424,
+      "access5": 0,
+      "access10": 3,
+      "eligible": 9,
+      "capex": 0,
+      "footCapex": 0,
+      "skyCapex": 0,
+      "feederCapex": 0,
+      "footMaintenance": 0,
+      "skyMaintenance": 0,
+      "feederMaintenance": 0,
+      "feederOperating": 0,
+      "maintenance": 0,
+      "annualOpex": 0,
+      "personMinutes": 1172116.9716316932,
+      "totalTrips": 19359.99999999995,
+      "conservation": 2.9103830456733704e-11,
+      "matched": 50.164518157705885,
+      "shopping": {
+        "total": 2516.7999999999984,
+        "rail": 1386.7401660047788,
+        "minutes": 156458.44665463423
+      },
+      "links": [
+        {
+          "n": "Inorbit Mall",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 8.110418545013811,
+            "f": 0,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "km": 0.4582813908760359,
+            "gen": 8.110418545013811
+          }
+        },
+        {
+          "n": "Sarath City Mall",
+          "s": "Kothaguda / Sarath City",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 8.311063404151234,
+            "f": 0,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "km": 0.4733297553113425,
+            "gen": 8.311063404151234
+          }
+        },
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 10.114224376767904,
+            "f": 0,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "km": 0.6085668282575928,
+            "gen": 10.114224376767904
+          }
+        },
+        {
+          "n": "Skyview entrance",
+          "s": "Niloufer / Skyview",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 8.311063404151234,
+            "f": 0,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "km": 0.4733297553113425,
+            "gen": 8.311063404151234
+          }
+        },
+        {
+          "n": "DLF entrance",
+          "s": "DLF Cyber City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 10.114224376767904,
+            "f": 0,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "km": 0.6085668282575928,
+            "gen": 10.114224376767904
+          }
+        },
+        {
+          "n": "HCU campus destination",
+          "s": "HCU Main Gate",
+          "km": 1.4,
+          "sky": false,
+          "access": {
+            "t": 15.594671872758587,
+            "f": 15,
+            "occ": 35,
+            "drive": 8.594671872758587,
+            "mode": "bus",
+            "km": 1.89331902124537,
+            "gen": 24.59467187275859
+          }
+        },
+        {
+          "n": "IIIT campus destination",
+          "s": "IIIT Junction",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 11.917385349377462,
+            "f": 0,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "km": 0.7438039012033096,
+            "gen": 11.917385349377462
+          }
+        },
+        {
+          "n": "Financial District offices",
+          "s": "Financial District",
+          "km": 1.2,
+          "sky": false,
+          "access": {
+            "t": 14.366861605220262,
+            "f": 15,
+            "occ": 35,
+            "drive": 7.3668616052202625,
+            "mode": "bus",
+            "km": 1.6228448753528695,
+            "gen": 23.36686160522026
+          }
+        },
+        {
+          "n": "Knowledge City offices",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 11.917385349377462,
+            "f": 0,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "km": 0.7438039012033096,
+            "gen": 11.917385349377462
+          }
+        }
+      ],
+      "deltaMetro": 0,
+      "meanMinutesSaved": 0,
+      "personHoursSaved": 0,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        }
+      ]
+    },
+    {
+      "network": "Phase IV",
+      "period": "Weekday evening",
+      "scenario": "Footpaths",
+      "metro": 11728.84212635149,
+      "avgTime": 60.43207435666122,
+      "job60": 33.548998022024804,
+      "roadHr": 4177.526964113392,
+      "auto": 8.052004462338617,
+      "private": 6801.424385214184,
+      "feederRoad": 11.824157794762746,
+      "access5": 0,
+      "access10": 7,
+      "eligible": 9,
+      "capex": 11.5,
+      "footCapex": 11.5,
+      "skyCapex": 0,
+      "feederCapex": 0,
+      "footMaintenance": 0.23,
+      "skyMaintenance": 0,
+      "feederMaintenance": 0,
+      "feederOperating": 0,
+      "maintenance": 0.23,
+      "annualOpex": 0.23,
+      "personMinutes": 1169964.959544958,
+      "totalTrips": 19359.99999999995,
+      "conservation": -3.637978807091713e-12,
+      "matched": 50.164518157705885,
+      "shopping": {
+        "total": 2516.7999999999975,
+        "rail": 1431.4231503935855,
+        "minutes": 154697.22995377117
+      },
+      "links": [
+        {
+          "n": "Inorbit Mall",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 7,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7
+          }
+        },
+        {
+          "n": "Sarath City Mall",
+          "s": "Kothaguda / Sarath City",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 5.666666666666667,
+            "f": 0,
+            "km": 0.35,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 5.666666666666667
+          }
+        },
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 7,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7
+          }
+        },
+        {
+          "n": "Skyview entrance",
+          "s": "Niloufer / Skyview",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 5.666666666666667,
+            "f": 0,
+            "km": 0.35,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 5.666666666666667
+          }
+        },
+        {
+          "n": "DLF entrance",
+          "s": "DLF Cyber City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 7,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7
+          }
+        },
+        {
+          "n": "HCU campus destination",
+          "s": "HCU Main Gate",
+          "km": 1.4,
+          "sky": false,
+          "access": {
+            "t": 19.666666666666668,
+            "f": 0,
+            "km": 1.4,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 19.666666666666668
+          }
+        },
+        {
+          "n": "IIIT campus destination",
+          "s": "IIIT Junction",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 8.333333333333334,
+            "f": 0,
+            "km": 0.55,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 8.333333333333334
+          }
+        },
+        {
+          "n": "Financial District offices",
+          "s": "Financial District",
+          "km": 1.2,
+          "sky": false,
+          "access": {
+            "t": 17,
+            "f": 0,
+            "km": 1.2,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 17
+          }
+        },
+        {
+          "n": "Knowledge City offices",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 8.333333333333334,
+            "f": 0,
+            "km": 0.55,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 8.333333333333334
+          }
+        }
+      ],
+      "deltaMetro": 177.53139870904124,
+      "meanMinutesSaved": 0.11115764910821468,
+      "personHoursSaved": 35.86686811225179,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 11.5,
+          "privateCapex": 0,
+          "publicCapex": 11.5,
+          "annualProjectOpex": 0.23,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.23
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 11.5,
+          "privateCapex": 0,
+          "publicCapex": 11.5,
+          "annualProjectOpex": 0.23,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.23
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 11.5,
+          "privateCapex": 0,
+          "publicCapex": 11.5,
+          "annualProjectOpex": 0.23,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.23
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 11.5,
+          "privateCapex": 0,
+          "publicCapex": 11.5,
+          "annualProjectOpex": 0.23,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.23
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 11.5,
+          "privateCapex": 0,
+          "publicCapex": 11.5,
+          "annualProjectOpex": 0.23,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.23
+        }
+      ]
+    },
+    {
+      "network": "Phase IV",
+      "period": "Weekday evening",
+      "scenario": "Footpaths + feeders",
+      "metro": 11823.442472512364,
+      "avgTime": 60.16718736117392,
+      "job60": 34.421100675205345,
+      "roadHr": 4103.2831274637265,
+      "auto": 8.038724250195283,
+      "private": 6714.396964427963,
+      "feederRoad": 48.482450705302135,
+      "access5": 0,
+      "access10": 7,
+      "eligible": 9,
+      "capex": 15.5,
+      "footCapex": 11.5,
+      "skyCapex": 0,
+      "feederCapex": 4,
+      "footMaintenance": 0.23,
+      "skyMaintenance": 0,
+      "feederMaintenance": 0.6,
+      "feederOperating": 1.2045,
+      "maintenance": 0.83,
+      "annualOpex": 2.0345,
+      "personMinutes": 1164836.7473123241,
+      "totalTrips": 19359.99999999995,
+      "conservation": 3.637978807091713e-12,
+      "matched": 50.164518157705885,
+      "shopping": {
+        "total": 2516.7999999999975,
+        "rail": 1431.4231503935855,
+        "minutes": 154697.22995377117
+      },
+      "links": [
+        {
+          "n": "Inorbit Mall",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 7,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7
+          }
+        },
+        {
+          "n": "Sarath City Mall",
+          "s": "Kothaguda / Sarath City",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 5.666666666666667,
+            "f": 0,
+            "km": 0.35,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 5.666666666666667
+          }
+        },
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 7,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7
+          }
+        },
+        {
+          "n": "Skyview entrance",
+          "s": "Niloufer / Skyview",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 5.666666666666667,
+            "f": 0,
+            "km": 0.35,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 5.666666666666667
+          }
+        },
+        {
+          "n": "DLF entrance",
+          "s": "DLF Cyber City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 7,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7
+          }
+        },
+        {
+          "n": "HCU campus destination",
+          "s": "HCU Main Gate",
+          "km": 1.4,
+          "sky": false,
+          "access": {
+            "t": 9.6,
+            "f": 5,
+            "km": 1.4,
+            "occ": 20,
+            "drive": 5.6,
+            "mode": "bus",
+            "gen": 12.6
+          }
+        },
+        {
+          "n": "IIIT campus destination",
+          "s": "IIIT Junction",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 8.333333333333334,
+            "f": 0,
+            "km": 0.55,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 8.333333333333334
+          }
+        },
+        {
+          "n": "Financial District offices",
+          "s": "Financial District",
+          "km": 1.2,
+          "sky": false,
+          "access": {
+            "t": 8.8,
+            "f": 5,
+            "km": 1.2,
+            "occ": 20,
+            "drive": 4.8,
+            "mode": "bus",
+            "gen": 11.8
+          }
+        },
+        {
+          "n": "Knowledge City offices",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 8.333333333333334,
+            "f": 0,
+            "km": 0.55,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 8.333333333333334
+          }
+        }
+      ],
+      "deltaMetro": 272.13174486991556,
+      "meanMinutesSaved": 0.3760446445955097,
+      "personHoursSaved": 121.33707198948444,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 15.5,
+          "privateCapex": 0,
+          "publicCapex": 15.5,
+          "annualProjectOpex": 2.0345,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 2.0345
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 15.5,
+          "privateCapex": 0,
+          "publicCapex": 15.5,
+          "annualProjectOpex": 2.0345,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 2.0345
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 15.5,
+          "privateCapex": 0,
+          "publicCapex": 15.5,
+          "annualProjectOpex": 2.0345,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 2.0345
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 15.5,
+          "privateCapex": 0,
+          "publicCapex": 15.5,
+          "annualProjectOpex": 2.0345,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 2.0345
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 15.5,
+          "privateCapex": 0,
+          "publicCapex": 15.5,
+          "annualProjectOpex": 2.0345,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 2.0345
+        }
+      ]
+    },
+    {
+      "network": "Phase IV",
+      "period": "Weekday evening",
+      "scenario": "Skywalks",
+      "metro": 11758.648304403872,
+      "avgTime": 60.37243199723036,
+      "job60": 33.548998022024804,
+      "roadHr": 4157.131432283575,
+      "auto": 8.048915338005926,
+      "private": 6774.303238193334,
+      "feederRoad": 11.824157794762746,
+      "access5": 0,
+      "access10": 7,
+      "eligible": 9,
+      "capex": 104.25,
+      "footCapex": 11.5,
+      "skyCapex": 92.75,
+      "feederCapex": 0,
+      "footMaintenance": 0.23,
+      "skyMaintenance": 2.31875,
+      "feederMaintenance": 0,
+      "feederOperating": 0,
+      "maintenance": 2.54875,
+      "annualOpex": 2.54875,
+      "personMinutes": 1168810.2834663766,
+      "totalTrips": 19359.99999999995,
+      "conservation": 3.637978807091713e-12,
+      "matched": 50.164518157705885,
+      "shopping": {
+        "total": 2516.7999999999947,
+        "rail": 1443.1784088058146,
+        "minutes": 154234.87702815598
+      },
+      "links": [
+        {
+          "n": "Inorbit Mall",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 6.5,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 6.5
+          }
+        },
+        {
+          "n": "Sarath City Mall",
+          "s": "Kothaguda / Sarath City",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 5.166666666666667,
+            "f": 0,
+            "km": 0.35,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 5.166666666666667
+          }
+        },
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 6.5,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 6.5
+          }
+        },
+        {
+          "n": "Skyview entrance",
+          "s": "Niloufer / Skyview",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 5.166666666666667,
+            "f": 0,
+            "km": 0.35,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 5.166666666666667
+          }
+        },
+        {
+          "n": "DLF entrance",
+          "s": "DLF Cyber City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 6.5,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 6.5
+          }
+        },
+        {
+          "n": "HCU campus destination",
+          "s": "HCU Main Gate",
+          "km": 1.4,
+          "sky": false,
+          "access": {
+            "t": 19.666666666666668,
+            "f": 0,
+            "km": 1.4,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 19.666666666666668
+          }
+        },
+        {
+          "n": "IIIT campus destination",
+          "s": "IIIT Junction",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 7.833333333333334,
+            "f": 0,
+            "km": 0.55,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7.833333333333334
+          }
+        },
+        {
+          "n": "Financial District offices",
+          "s": "Financial District",
+          "km": 1.2,
+          "sky": false,
+          "access": {
+            "t": 17,
+            "f": 0,
+            "km": 1.2,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 17
+          }
+        },
+        {
+          "n": "Knowledge City offices",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 7.833333333333334,
+            "f": 0,
+            "km": 0.55,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7.833333333333334
+          }
+        }
+      ],
+      "deltaMetro": 207.3375767614234,
+      "meanMinutesSaved": 0.17080000853907507,
+      "personHoursSaved": 55.111469421943184,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 104.25,
+          "privateCapex": 0,
+          "publicCapex": 104.25,
+          "annualProjectOpex": 2.54875,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 2.54875
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 104.25,
+          "privateCapex": 23.1875,
+          "publicCapex": 81.0625,
+          "annualProjectOpex": 2.54875,
+          "privateAnnualOpex": 0.5796875,
+          "publicAnnualOpex": 1.9690625000000002
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 104.25,
+          "privateCapex": 46.375,
+          "publicCapex": 57.875,
+          "annualProjectOpex": 2.54875,
+          "privateAnnualOpex": 1.159375,
+          "publicAnnualOpex": 1.389375
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 104.25,
+          "privateCapex": 69.5625,
+          "publicCapex": 34.6875,
+          "annualProjectOpex": 2.54875,
+          "privateAnnualOpex": 1.7390625,
+          "publicAnnualOpex": 0.8096875000000001
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 104.25,
+          "privateCapex": 92.75,
+          "publicCapex": 11.5,
+          "annualProjectOpex": 2.54875,
+          "privateAnnualOpex": 2.31875,
+          "publicAnnualOpex": 0.22999999999999998
+        }
+      ]
+    },
+    {
+      "network": "Phase IV",
+      "period": "Weekday evening",
+      "scenario": "Skywalks + feeders",
+      "metro": 11853.248650564736,
+      "avgTime": 60.10754500174304,
+      "job60": 34.421100675205345,
+      "roadHr": 4082.8875956339093,
+      "auto": 8.035635125862594,
+      "private": 6687.275817407106,
+      "feederRoad": 48.482450705302135,
+      "access5": 0,
+      "access10": 7,
+      "eligible": 9,
+      "capex": 108.25,
+      "footCapex": 11.5,
+      "skyCapex": 92.75,
+      "feederCapex": 4,
+      "footMaintenance": 0.23,
+      "skyMaintenance": 2.31875,
+      "feederMaintenance": 0.6,
+      "feederOperating": 1.2045,
+      "maintenance": 3.14875,
+      "annualOpex": 4.35325,
+      "personMinutes": 1163682.0712337422,
+      "totalTrips": 19359.99999999995,
+      "conservation": -1.0913936421275139e-11,
+      "matched": 50.164518157705885,
+      "shopping": {
+        "total": 2516.7999999999947,
+        "rail": 1443.1784088058146,
+        "minutes": 154234.87702815598
+      },
+      "links": [
+        {
+          "n": "Inorbit Mall",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 6.5,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 6.5
+          }
+        },
+        {
+          "n": "Sarath City Mall",
+          "s": "Kothaguda / Sarath City",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 5.166666666666667,
+            "f": 0,
+            "km": 0.35,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 5.166666666666667
+          }
+        },
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 6.5,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 6.5
+          }
+        },
+        {
+          "n": "Skyview entrance",
+          "s": "Niloufer / Skyview",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 5.166666666666667,
+            "f": 0,
+            "km": 0.35,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 5.166666666666667
+          }
+        },
+        {
+          "n": "DLF entrance",
+          "s": "DLF Cyber City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 6.5,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 6.5
+          }
+        },
+        {
+          "n": "HCU campus destination",
+          "s": "HCU Main Gate",
+          "km": 1.4,
+          "sky": false,
+          "access": {
+            "t": 9.6,
+            "f": 5,
+            "km": 1.4,
+            "occ": 20,
+            "drive": 5.6,
+            "mode": "bus",
+            "gen": 12.6
+          }
+        },
+        {
+          "n": "IIIT campus destination",
+          "s": "IIIT Junction",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 7.833333333333334,
+            "f": 0,
+            "km": 0.55,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7.833333333333334
+          }
+        },
+        {
+          "n": "Financial District offices",
+          "s": "Financial District",
+          "km": 1.2,
+          "sky": false,
+          "access": {
+            "t": 8.8,
+            "f": 5,
+            "km": 1.2,
+            "occ": 20,
+            "drive": 4.8,
+            "mode": "bus",
+            "gen": 11.8
+          }
+        },
+        {
+          "n": "Knowledge City offices",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 7.833333333333334,
+            "f": 0,
+            "km": 0.55,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7.833333333333334
+          }
+        }
+      ],
+      "deltaMetro": 301.9379229222868,
+      "meanMinutesSaved": 0.4356870040263914,
+      "personHoursSaved": 140.5816732991836,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 108.25,
+          "privateCapex": 0,
+          "publicCapex": 108.25,
+          "annualProjectOpex": 4.35325,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 4.35325
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 108.25,
+          "privateCapex": 23.1875,
+          "publicCapex": 85.0625,
+          "annualProjectOpex": 4.35325,
+          "privateAnnualOpex": 0.5796875,
+          "publicAnnualOpex": 3.7735625
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 108.25,
+          "privateCapex": 46.375,
+          "publicCapex": 61.875,
+          "annualProjectOpex": 4.35325,
+          "privateAnnualOpex": 1.159375,
+          "publicAnnualOpex": 3.1938750000000002
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 108.25,
+          "privateCapex": 69.5625,
+          "publicCapex": 38.6875,
+          "annualProjectOpex": 4.35325,
+          "privateAnnualOpex": 1.7390625,
+          "publicAnnualOpex": 2.6141875
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 108.25,
+          "privateCapex": 92.75,
+          "publicCapex": 15.5,
+          "annualProjectOpex": 4.35325,
+          "privateAnnualOpex": 2.31875,
+          "publicAnnualOpex": 2.0345
+        }
+      ]
+    },
+    {
+      "network": "Phase IV",
+      "period": "Weekend afternoon",
+      "scenario": "Existing access",
+      "metro": 5543.4012763207365,
+      "avgTime": 54.15544010857679,
+      "job60": 34.28139850015852,
+      "roadHr": 4036.365229177174,
+      "auto": 5.583093683066924,
+      "private": 7316.828838636439,
+      "feederRoad": 11.941716756375003,
+      "access5": 0,
+      "access10": 3,
+      "eligible": 9,
+      "capex": 0,
+      "footCapex": 0,
+      "skyCapex": 0,
+      "feederCapex": 0,
+      "footMaintenance": 0,
+      "skyMaintenance": 0,
+      "feederMaintenance": 0,
+      "feederOperating": 0,
+      "maintenance": 0,
+      "annualOpex": 0,
+      "personMinutes": 754883.5107614716,
+      "totalTrips": 13939.199999999963,
+      "conservation": 2.9103830456733704e-11,
+      "matched": 41.11241542441648,
+      "shopping": {
+        "total": 4181.759999999995,
+        "rail": 1444.0087111051482,
+        "minutes": 229660.7241192443
+      },
+      "links": [
+        {
+          "n": "Inorbit Mall",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 8.110418545013811,
+            "f": 0,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "km": 0.4582813908760359,
+            "gen": 8.110418545013811
+          }
+        },
+        {
+          "n": "Sarath City Mall",
+          "s": "Kothaguda / Sarath City",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 8.311063404151234,
+            "f": 0,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "km": 0.4733297553113425,
+            "gen": 8.311063404151234
+          }
+        },
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 10.114224376767904,
+            "f": 0,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "km": 0.6085668282575928,
+            "gen": 10.114224376767904
+          }
+        },
+        {
+          "n": "Skyview entrance",
+          "s": "Niloufer / Skyview",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 8.311063404151234,
+            "f": 0,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "km": 0.4733297553113425,
+            "gen": 8.311063404151234
+          }
+        },
+        {
+          "n": "DLF entrance",
+          "s": "DLF Cyber City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 10.114224376767904,
+            "f": 0,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "km": 0.6085668282575928,
+            "gen": 10.114224376767904
+          }
+        },
+        {
+          "n": "HCU campus destination",
+          "s": "HCU Main Gate",
+          "km": 1.4,
+          "sky": false,
+          "access": {
+            "t": 13.531950623296527,
+            "f": 15,
+            "occ": 35,
+            "drive": 6.5319506232965265,
+            "mode": "bus",
+            "km": 1.89331902124537,
+            "gen": 22.531950623296527
+          }
+        },
+        {
+          "n": "IIIT campus destination",
+          "s": "IIIT Junction",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 11.917385349377462,
+            "f": 0,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "km": 0.7438039012033096,
+            "gen": 11.917385349377462
+          }
+        },
+        {
+          "n": "Financial District offices",
+          "s": "Financial District",
+          "km": 1.2,
+          "sky": false,
+          "access": {
+            "t": 12.5988148199674,
+            "f": 15,
+            "occ": 35,
+            "drive": 5.5988148199674,
+            "mode": "bus",
+            "km": 1.6228448753528695,
+            "gen": 21.5988148199674
+          }
+        },
+        {
+          "n": "Knowledge City offices",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 11.917385349377462,
+            "f": 0,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "km": 0.7438039012033096,
+            "gen": 11.917385349377462
+          }
+        }
+      ],
+      "deltaMetro": 0,
+      "meanMinutesSaved": 0,
+      "personHoursSaved": 0,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        }
+      ]
+    },
+    {
+      "network": "Phase IV",
+      "period": "Weekend afternoon",
+      "scenario": "Footpaths",
+      "metro": 5641.948696757166,
+      "avgTime": 54.18280400143028,
+      "job60": 33.749228740264094,
+      "roadHr": 3977.0296769861934,
+      "auto": 5.57244245754089,
+      "private": 7229.619437449648,
+      "feederRoad": 5.992678225846188,
+      "access5": 0,
+      "access10": 7,
+      "eligible": 9,
+      "capex": 11.5,
+      "footCapex": 11.5,
+      "skyCapex": 0,
+      "feederCapex": 0,
+      "footMaintenance": 0.23,
+      "skyMaintenance": 0,
+      "feederMaintenance": 0,
+      "feederOperating": 0,
+      "maintenance": 0.23,
+      "annualOpex": 0.23,
+      "personMinutes": 755264.9415367349,
+      "totalTrips": 13939.199999999963,
+      "conservation": 2.9103830456733704e-11,
+      "matched": 41.11241542441648,
+      "shopping": {
+        "total": 4181.7599999999875,
+        "rail": 1505.7063075023789,
+        "minutes": 229364.3550558672
+      },
+      "links": [
+        {
+          "n": "Inorbit Mall",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 7,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7
+          }
+        },
+        {
+          "n": "Sarath City Mall",
+          "s": "Kothaguda / Sarath City",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 5.666666666666667,
+            "f": 0,
+            "km": 0.35,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 5.666666666666667
+          }
+        },
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 7,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7
+          }
+        },
+        {
+          "n": "Skyview entrance",
+          "s": "Niloufer / Skyview",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 5.666666666666667,
+            "f": 0,
+            "km": 0.35,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 5.666666666666667
+          }
+        },
+        {
+          "n": "DLF entrance",
+          "s": "DLF Cyber City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 7,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7
+          }
+        },
+        {
+          "n": "HCU campus destination",
+          "s": "HCU Main Gate",
+          "km": 1.4,
+          "sky": false,
+          "access": {
+            "t": 19.666666666666668,
+            "f": 0,
+            "km": 1.4,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 19.666666666666668
+          }
+        },
+        {
+          "n": "IIIT campus destination",
+          "s": "IIIT Junction",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 8.333333333333334,
+            "f": 0,
+            "km": 0.55,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 8.333333333333334
+          }
+        },
+        {
+          "n": "Financial District offices",
+          "s": "Financial District",
+          "km": 1.2,
+          "sky": false,
+          "access": {
+            "t": 17,
+            "f": 0,
+            "km": 1.2,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 17
+          }
+        },
+        {
+          "n": "Knowledge City offices",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 8.333333333333334,
+            "f": 0,
+            "km": 0.55,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 8.333333333333334
+          }
+        }
+      ],
+      "deltaMetro": 98.54742043642909,
+      "meanMinutesSaved": -0.027363892853486504,
+      "personHoursSaved": -6.357179587722445,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 11.5,
+          "privateCapex": 0,
+          "publicCapex": 11.5,
+          "annualProjectOpex": 0.23,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.23
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 11.5,
+          "privateCapex": 0,
+          "publicCapex": 11.5,
+          "annualProjectOpex": 0.23,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.23
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 11.5,
+          "privateCapex": 0,
+          "publicCapex": 11.5,
+          "annualProjectOpex": 0.23,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.23
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 11.5,
+          "privateCapex": 0,
+          "publicCapex": 11.5,
+          "annualProjectOpex": 0.23,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.23
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 11.5,
+          "privateCapex": 0,
+          "publicCapex": 11.5,
+          "annualProjectOpex": 0.23,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.23
+        }
+      ]
+    },
+    {
+      "network": "Phase IV",
+      "period": "Weekend afternoon",
+      "scenario": "Footpaths + feeders",
+      "metro": 5679.413104743861,
+      "avgTime": 54.134864576869575,
+      "job60": 34.621331393444635,
+      "roadHr": 3950.366772175783,
+      "auto": 5.568231645194919,
+      "private": 7196.070829933472,
+      "feederRoad": 15.381348478870187,
+      "access5": 0,
+      "access10": 7,
+      "eligible": 9,
+      "capex": 15.5,
+      "footCapex": 11.5,
+      "skyCapex": 0,
+      "feederCapex": 4,
+      "footMaintenance": 0.23,
+      "skyMaintenance": 0,
+      "feederMaintenance": 0.6,
+      "feederOperating": 1.2045,
+      "maintenance": 0.83,
+      "annualOpex": 2.0345,
+      "personMinutes": 754596.7043098983,
+      "totalTrips": 13939.199999999963,
+      "conservation": 2.1827872842550278e-11,
+      "matched": 41.11241542441648,
+      "shopping": {
+        "total": 4181.7599999999875,
+        "rail": 1505.7063075023789,
+        "minutes": 229364.3550558672
+      },
+      "links": [
+        {
+          "n": "Inorbit Mall",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 7,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7
+          }
+        },
+        {
+          "n": "Sarath City Mall",
+          "s": "Kothaguda / Sarath City",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 5.666666666666667,
+            "f": 0,
+            "km": 0.35,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 5.666666666666667
+          }
+        },
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 7,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7
+          }
+        },
+        {
+          "n": "Skyview entrance",
+          "s": "Niloufer / Skyview",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 5.666666666666667,
+            "f": 0,
+            "km": 0.35,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 5.666666666666667
+          }
+        },
+        {
+          "n": "DLF entrance",
+          "s": "DLF Cyber City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 7,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7
+          }
+        },
+        {
+          "n": "HCU campus destination",
+          "s": "HCU Main Gate",
+          "km": 1.4,
+          "sky": false,
+          "access": {
+            "t": 9.6,
+            "f": 5,
+            "km": 1.4,
+            "occ": 20,
+            "drive": 5.6,
+            "mode": "bus",
+            "gen": 12.6
+          }
+        },
+        {
+          "n": "IIIT campus destination",
+          "s": "IIIT Junction",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 8.333333333333334,
+            "f": 0,
+            "km": 0.55,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 8.333333333333334
+          }
+        },
+        {
+          "n": "Financial District offices",
+          "s": "Financial District",
+          "km": 1.2,
+          "sky": false,
+          "access": {
+            "t": 8.8,
+            "f": 5,
+            "km": 1.2,
+            "occ": 20,
+            "drive": 4.8,
+            "mode": "bus",
+            "gen": 11.8
+          }
+        },
+        {
+          "n": "Knowledge City offices",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 8.333333333333334,
+            "f": 0,
+            "km": 0.55,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 8.333333333333334
+          }
+        }
+      ],
+      "deltaMetro": 136.01182842312483,
+      "meanMinutesSaved": 0.020575531707216044,
+      "personHoursSaved": 4.780107526221157,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 15.5,
+          "privateCapex": 0,
+          "publicCapex": 15.5,
+          "annualProjectOpex": 2.0345,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 2.0345
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 15.5,
+          "privateCapex": 0,
+          "publicCapex": 15.5,
+          "annualProjectOpex": 2.0345,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 2.0345
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 15.5,
+          "privateCapex": 0,
+          "publicCapex": 15.5,
+          "annualProjectOpex": 2.0345,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 2.0345
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 15.5,
+          "privateCapex": 0,
+          "publicCapex": 15.5,
+          "annualProjectOpex": 2.0345,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 2.0345
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 15.5,
+          "privateCapex": 0,
+          "publicCapex": 15.5,
+          "annualProjectOpex": 2.0345,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 2.0345
+        }
+      ]
+    },
+    {
+      "network": "Phase IV",
+      "period": "Weekend afternoon",
+      "scenario": "Skywalks",
+      "metro": 5668.857000647937,
+      "avgTime": 54.15411829153182,
+      "job60": 33.749228740264094,
+      "roadHr": 3961.237648327933,
+      "auto": 5.570295336130824,
+      "private": 7205.824354427359,
+      "feederRoad": 5.992678225846188,
+      "access5": 0,
+      "access10": 7,
+      "eligible": 9,
+      "capex": 104.25,
+      "footCapex": 11.5,
+      "skyCapex": 92.75,
+      "feederCapex": 0,
+      "footMaintenance": 0.23,
+      "skyMaintenance": 2.31875,
+      "feederMaintenance": 0,
+      "feederOperating": 0,
+      "maintenance": 2.54875,
+      "annualOpex": 2.54875,
+      "personMinutes": 754865.0856893184,
+      "totalTrips": 13939.199999999963,
+      "conservation": 1.2732925824820995e-11,
+      "matched": 41.11241542441648,
+      "shopping": {
+        "total": 4181.75999999999,
+        "rail": 1526.1190432316953,
+        "minutes": 229065.18595351747
+      },
+      "links": [
+        {
+          "n": "Inorbit Mall",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 6.5,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 6.5
+          }
+        },
+        {
+          "n": "Sarath City Mall",
+          "s": "Kothaguda / Sarath City",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 5.166666666666667,
+            "f": 0,
+            "km": 0.35,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 5.166666666666667
+          }
+        },
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 6.5,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 6.5
+          }
+        },
+        {
+          "n": "Skyview entrance",
+          "s": "Niloufer / Skyview",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 5.166666666666667,
+            "f": 0,
+            "km": 0.35,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 5.166666666666667
+          }
+        },
+        {
+          "n": "DLF entrance",
+          "s": "DLF Cyber City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 6.5,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 6.5
+          }
+        },
+        {
+          "n": "HCU campus destination",
+          "s": "HCU Main Gate",
+          "km": 1.4,
+          "sky": false,
+          "access": {
+            "t": 19.666666666666668,
+            "f": 0,
+            "km": 1.4,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 19.666666666666668
+          }
+        },
+        {
+          "n": "IIIT campus destination",
+          "s": "IIIT Junction",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 7.833333333333334,
+            "f": 0,
+            "km": 0.55,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7.833333333333334
+          }
+        },
+        {
+          "n": "Financial District offices",
+          "s": "Financial District",
+          "km": 1.2,
+          "sky": false,
+          "access": {
+            "t": 17,
+            "f": 0,
+            "km": 1.2,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 17
+          }
+        },
+        {
+          "n": "Knowledge City offices",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 7.833333333333334,
+            "f": 0,
+            "km": 0.55,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7.833333333333334
+          }
+        }
+      ],
+      "deltaMetro": 125.45572432720019,
+      "meanMinutesSaved": 0.0013218170449675881,
+      "personHoursSaved": 0.3070845358869216,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 104.25,
+          "privateCapex": 0,
+          "publicCapex": 104.25,
+          "annualProjectOpex": 2.54875,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 2.54875
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 104.25,
+          "privateCapex": 23.1875,
+          "publicCapex": 81.0625,
+          "annualProjectOpex": 2.54875,
+          "privateAnnualOpex": 0.5796875,
+          "publicAnnualOpex": 1.9690625000000002
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 104.25,
+          "privateCapex": 46.375,
+          "publicCapex": 57.875,
+          "annualProjectOpex": 2.54875,
+          "privateAnnualOpex": 1.159375,
+          "publicAnnualOpex": 1.389375
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 104.25,
+          "privateCapex": 69.5625,
+          "publicCapex": 34.6875,
+          "annualProjectOpex": 2.54875,
+          "privateAnnualOpex": 1.7390625,
+          "publicAnnualOpex": 0.8096875000000001
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 104.25,
+          "privateCapex": 92.75,
+          "publicCapex": 11.5,
+          "annualProjectOpex": 2.54875,
+          "privateAnnualOpex": 2.31875,
+          "publicAnnualOpex": 0.22999999999999998
+        }
+      ]
+    },
+    {
+      "network": "Phase IV",
+      "period": "Weekend afternoon",
+      "scenario": "Skywalks + feeders",
+      "metro": 5706.321408634636,
+      "avgTime": 54.1061788669711,
+      "job60": 34.621331393444635,
+      "roadHr": 3934.5747435175226,
+      "auto": 5.566084523784853,
+      "private": 7172.275746911184,
+      "feederRoad": 15.381348478870187,
+      "access5": 0,
+      "access10": 7,
+      "eligible": 9,
+      "capex": 108.25,
+      "footCapex": 11.5,
+      "skyCapex": 92.75,
+      "feederCapex": 4,
+      "footMaintenance": 0.23,
+      "skyMaintenance": 2.31875,
+      "feederMaintenance": 0.6,
+      "feederOperating": 1.2045,
+      "maintenance": 3.14875,
+      "annualOpex": 4.35325,
+      "personMinutes": 754196.8484624815,
+      "totalTrips": 13939.199999999963,
+      "conservation": 7.275957614183426e-12,
+      "matched": 41.11241542441648,
+      "shopping": {
+        "total": 4181.75999999999,
+        "rail": 1526.1190432316953,
+        "minutes": 229065.18595351747
+      },
+      "links": [
+        {
+          "n": "Inorbit Mall",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 6.5,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 6.5
+          }
+        },
+        {
+          "n": "Sarath City Mall",
+          "s": "Kothaguda / Sarath City",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 5.166666666666667,
+            "f": 0,
+            "km": 0.35,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 5.166666666666667
+          }
+        },
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 6.5,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 6.5
+          }
+        },
+        {
+          "n": "Skyview entrance",
+          "s": "Niloufer / Skyview",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 5.166666666666667,
+            "f": 0,
+            "km": 0.35,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 5.166666666666667
+          }
+        },
+        {
+          "n": "DLF entrance",
+          "s": "DLF Cyber City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 6.5,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 6.5
+          }
+        },
+        {
+          "n": "HCU campus destination",
+          "s": "HCU Main Gate",
+          "km": 1.4,
+          "sky": false,
+          "access": {
+            "t": 9.6,
+            "f": 5,
+            "km": 1.4,
+            "occ": 20,
+            "drive": 5.6,
+            "mode": "bus",
+            "gen": 12.6
+          }
+        },
+        {
+          "n": "IIIT campus destination",
+          "s": "IIIT Junction",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 7.833333333333334,
+            "f": 0,
+            "km": 0.55,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7.833333333333334
+          }
+        },
+        {
+          "n": "Financial District offices",
+          "s": "Financial District",
+          "km": 1.2,
+          "sky": false,
+          "access": {
+            "t": 8.8,
+            "f": 5,
+            "km": 1.2,
+            "occ": 20,
+            "drive": 4.8,
+            "mode": "bus",
+            "gen": 11.8
+          }
+        },
+        {
+          "n": "Knowledge City offices",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 7.833333333333334,
+            "f": 0,
+            "km": 0.55,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7.833333333333334
+          }
+        }
+      ],
+      "deltaMetro": 162.92013231389956,
+      "meanMinutesSaved": 0.04926124160569145,
+      "personHoursSaved": 11.444371649834405,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 108.25,
+          "privateCapex": 0,
+          "publicCapex": 108.25,
+          "annualProjectOpex": 4.35325,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 4.35325
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 108.25,
+          "privateCapex": 23.1875,
+          "publicCapex": 85.0625,
+          "annualProjectOpex": 4.35325,
+          "privateAnnualOpex": 0.5796875,
+          "publicAnnualOpex": 3.7735625
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 108.25,
+          "privateCapex": 46.375,
+          "publicCapex": 61.875,
+          "annualProjectOpex": 4.35325,
+          "privateAnnualOpex": 1.159375,
+          "publicAnnualOpex": 3.1938750000000002
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 108.25,
+          "privateCapex": 69.5625,
+          "publicCapex": 38.6875,
+          "annualProjectOpex": 4.35325,
+          "privateAnnualOpex": 1.7390625,
+          "publicAnnualOpex": 2.6141875
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 108.25,
+          "privateCapex": 92.75,
+          "publicCapex": 15.5,
+          "annualProjectOpex": 4.35325,
+          "privateAnnualOpex": 2.31875,
+          "publicAnnualOpex": 2.0345
+        }
+      ]
+    },
+    {
+      "network": "Phase IV",
+      "period": "Weekend evening",
+      "scenario": "Existing access",
+      "metro": 7799.627452107204,
+      "avgTime": 58.62151034404176,
+      "job60": 33.07025698163704,
+      "roadHr": 4052.4024550610197,
+      "auto": 4.87060331575505,
+      "private": 6810.777808830363,
+      "feederRoad": 16.607695348716213,
+      "access5": 0,
+      "access10": 3,
+      "eligible": 9,
+      "capex": 0,
+      "footCapex": 0,
+      "skyCapex": 0,
+      "feederCapex": 0,
+      "footMaintenance": 0,
+      "skyMaintenance": 0,
+      "feederMaintenance": 0,
+      "feederOperating": 0,
+      "maintenance": 0,
+      "annualOpex": 0,
+      "personMinutes": 907929.9522085164,
+      "totalTrips": 15487.99999999996,
+      "conservation": 3.637978807091713e-11,
+      "matched": 37.01364913914551,
+      "shopping": {
+        "total": 4956.160000000002,
+        "rail": 2289.8457230041977,
+        "minutes": 295769.3928582819
+      },
+      "links": [
+        {
+          "n": "Inorbit Mall",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 8.110418545013811,
+            "f": 0,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "km": 0.4582813908760359,
+            "gen": 8.110418545013811
+          }
+        },
+        {
+          "n": "Sarath City Mall",
+          "s": "Kothaguda / Sarath City",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 8.311063404151234,
+            "f": 0,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "km": 0.4733297553113425,
+            "gen": 8.311063404151234
+          }
+        },
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 10.114224376767904,
+            "f": 0,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "km": 0.6085668282575928,
+            "gen": 10.114224376767904
+          }
+        },
+        {
+          "n": "Skyview entrance",
+          "s": "Niloufer / Skyview",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 8.311063404151234,
+            "f": 0,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "km": 0.4733297553113425,
+            "gen": 8.311063404151234
+          }
+        },
+        {
+          "n": "DLF entrance",
+          "s": "DLF Cyber City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 10.114224376767904,
+            "f": 0,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "km": 0.6085668282575928,
+            "gen": 10.114224376767904
+          }
+        },
+        {
+          "n": "HCU campus destination",
+          "s": "HCU Main Gate",
+          "km": 1.4,
+          "sky": false,
+          "access": {
+            "t": 14.68464779211356,
+            "f": 15,
+            "occ": 35,
+            "drive": 7.6846477921135605,
+            "mode": "bus",
+            "km": 1.89331902124537,
+            "gen": 23.68464779211356
+          }
+        },
+        {
+          "n": "IIIT campus destination",
+          "s": "IIIT Junction",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 11.917385349377462,
+            "f": 0,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "km": 0.7438039012033096,
+            "gen": 11.917385349377462
+          }
+        },
+        {
+          "n": "Financial District offices",
+          "s": "Financial District",
+          "km": 1.2,
+          "sky": false,
+          "access": {
+            "t": 13.58684096466753,
+            "f": 15,
+            "occ": 35,
+            "drive": 6.586840964667529,
+            "mode": "bus",
+            "km": 1.6228448753528695,
+            "gen": 22.58684096466753
+          }
+        },
+        {
+          "n": "Knowledge City offices",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 11.917385349377462,
+            "f": 0,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "km": 0.7438039012033096,
+            "gen": 11.917385349377462
+          }
+        }
+      ],
+      "deltaMetro": 0,
+      "meanMinutesSaved": 0,
+      "personHoursSaved": 0,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 0,
+          "privateCapex": 0,
+          "publicCapex": 0,
+          "annualProjectOpex": 0,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0
+        }
+      ]
+    },
+    {
+      "network": "Phase IV",
+      "period": "Weekend evening",
+      "scenario": "Footpaths",
+      "metro": 7959.74279331835,
+      "avgTime": 58.5103457069109,
+      "job60": 33.548998022024804,
+      "roadHr": 3944.8008893411907,
+      "auto": 4.8536405948766514,
+      "private": 6666.335370289663,
+      "feederRoad": 9.138012814987578,
+      "access5": 0,
+      "access10": 7,
+      "eligible": 9,
+      "capex": 11.5,
+      "footCapex": 11.5,
+      "skyCapex": 0,
+      "feederCapex": 0,
+      "footMaintenance": 0.23,
+      "skyMaintenance": 0,
+      "feederMaintenance": 0,
+      "feederOperating": 0,
+      "maintenance": 0.23,
+      "annualOpex": 0.23,
+      "personMinutes": 906208.2343086336,
+      "totalTrips": 15487.99999999996,
+      "conservation": 2.7284841053187847e-11,
+      "matched": 37.01364913914551,
+      "shopping": {
+        "total": 4956.1600000000035,
+        "rail": 2371.0346817638983,
+        "minutes": 293770.04554463486
+      },
+      "links": [
+        {
+          "n": "Inorbit Mall",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 7,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7
+          }
+        },
+        {
+          "n": "Sarath City Mall",
+          "s": "Kothaguda / Sarath City",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 5.666666666666667,
+            "f": 0,
+            "km": 0.35,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 5.666666666666667
+          }
+        },
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 7,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7
+          }
+        },
+        {
+          "n": "Skyview entrance",
+          "s": "Niloufer / Skyview",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 5.666666666666667,
+            "f": 0,
+            "km": 0.35,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 5.666666666666667
+          }
+        },
+        {
+          "n": "DLF entrance",
+          "s": "DLF Cyber City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 7,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7
+          }
+        },
+        {
+          "n": "HCU campus destination",
+          "s": "HCU Main Gate",
+          "km": 1.4,
+          "sky": false,
+          "access": {
+            "t": 19.666666666666668,
+            "f": 0,
+            "km": 1.4,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 19.666666666666668
+          }
+        },
+        {
+          "n": "IIIT campus destination",
+          "s": "IIIT Junction",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 8.333333333333334,
+            "f": 0,
+            "km": 0.55,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 8.333333333333334
+          }
+        },
+        {
+          "n": "Financial District offices",
+          "s": "Financial District",
+          "km": 1.2,
+          "sky": false,
+          "access": {
+            "t": 17,
+            "f": 0,
+            "km": 1.2,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 17
+          }
+        },
+        {
+          "n": "Knowledge City offices",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 8.333333333333334,
+            "f": 0,
+            "km": 0.55,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 8.333333333333334
+          }
+        }
+      ],
+      "deltaMetro": 160.1153412111462,
+      "meanMinutesSaved": 0.11116463713086233,
+      "personHoursSaved": 28.69529833138028,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 11.5,
+          "privateCapex": 0,
+          "publicCapex": 11.5,
+          "annualProjectOpex": 0.23,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.23
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 11.5,
+          "privateCapex": 0,
+          "publicCapex": 11.5,
+          "annualProjectOpex": 0.23,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.23
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 11.5,
+          "privateCapex": 0,
+          "publicCapex": 11.5,
+          "annualProjectOpex": 0.23,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.23
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 11.5,
+          "privateCapex": 0,
+          "publicCapex": 11.5,
+          "annualProjectOpex": 0.23,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.23
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 11.5,
+          "privateCapex": 0,
+          "publicCapex": 11.5,
+          "annualProjectOpex": 0.23,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 0.23
+        }
+      ]
+    },
+    {
+      "network": "Phase IV",
+      "period": "Weekend evening",
+      "scenario": "Footpaths + feeders",
+      "metro": 8013.661398871401,
+      "avgTime": 58.379798743009495,
+      "job60": 34.421100675205345,
+      "roadHr": 3904.067006356149,
+      "auto": 4.8467983373704,
+      "private": 6617.2004785565305,
+      "feederRoad": 26.771060037724773,
+      "access5": 0,
+      "access10": 7,
+      "eligible": 9,
+      "capex": 15.5,
+      "footCapex": 11.5,
+      "skyCapex": 0,
+      "feederCapex": 4,
+      "footMaintenance": 0.23,
+      "skyMaintenance": 0,
+      "feederMaintenance": 0.6,
+      "feederOperating": 1.2045,
+      "maintenance": 0.83,
+      "annualOpex": 2.0345,
+      "personMinutes": 904186.3229317287,
+      "totalTrips": 15487.99999999996,
+      "conservation": 3.2741809263825417e-11,
+      "matched": 37.01364913914551,
+      "shopping": {
+        "total": 4956.1600000000035,
+        "rail": 2371.0346817638983,
+        "minutes": 293770.04554463486
+      },
+      "links": [
+        {
+          "n": "Inorbit Mall",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 7,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7
+          }
+        },
+        {
+          "n": "Sarath City Mall",
+          "s": "Kothaguda / Sarath City",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 5.666666666666667,
+            "f": 0,
+            "km": 0.35,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 5.666666666666667
+          }
+        },
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 7,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7
+          }
+        },
+        {
+          "n": "Skyview entrance",
+          "s": "Niloufer / Skyview",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 5.666666666666667,
+            "f": 0,
+            "km": 0.35,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 5.666666666666667
+          }
+        },
+        {
+          "n": "DLF entrance",
+          "s": "DLF Cyber City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 7,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7
+          }
+        },
+        {
+          "n": "HCU campus destination",
+          "s": "HCU Main Gate",
+          "km": 1.4,
+          "sky": false,
+          "access": {
+            "t": 9.6,
+            "f": 5,
+            "km": 1.4,
+            "occ": 20,
+            "drive": 5.6,
+            "mode": "bus",
+            "gen": 12.6
+          }
+        },
+        {
+          "n": "IIIT campus destination",
+          "s": "IIIT Junction",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 8.333333333333334,
+            "f": 0,
+            "km": 0.55,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 8.333333333333334
+          }
+        },
+        {
+          "n": "Financial District offices",
+          "s": "Financial District",
+          "km": 1.2,
+          "sky": false,
+          "access": {
+            "t": 8.8,
+            "f": 5,
+            "km": 1.2,
+            "occ": 20,
+            "drive": 4.8,
+            "mode": "bus",
+            "gen": 11.8
+          }
+        },
+        {
+          "n": "Knowledge City offices",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 8.333333333333334,
+            "f": 0,
+            "km": 0.55,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 8.333333333333334
+          }
+        }
+      ],
+      "deltaMetro": 214.03394676419703,
+      "meanMinutesSaved": 0.2417116010322644,
+      "personHoursSaved": 62.393821279795766,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 15.5,
+          "privateCapex": 0,
+          "publicCapex": 15.5,
+          "annualProjectOpex": 2.0345,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 2.0345
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 15.5,
+          "privateCapex": 0,
+          "publicCapex": 15.5,
+          "annualProjectOpex": 2.0345,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 2.0345
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 15.5,
+          "privateCapex": 0,
+          "publicCapex": 15.5,
+          "annualProjectOpex": 2.0345,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 2.0345
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 15.5,
+          "privateCapex": 0,
+          "publicCapex": 15.5,
+          "annualProjectOpex": 2.0345,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 2.0345
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 15.5,
+          "privateCapex": 0,
+          "publicCapex": 15.5,
+          "annualProjectOpex": 2.0345,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 2.0345
+        }
+      ]
+    },
+    {
+      "network": "Phase IV",
+      "period": "Weekend evening",
+      "scenario": "Skywalks",
+      "metro": 7997.862619746135,
+      "avgTime": 58.44574178389122,
+      "job60": 33.548998022024804,
+      "roadHr": 3920.132084290465,
+      "auto": 4.850418025047874,
+      "private": 6632.00207907639,
+      "feederRoad": 9.112651495228777,
+      "access5": 0,
+      "access10": 7,
+      "eligible": 9,
+      "capex": 104.25,
+      "footCapex": 11.5,
+      "skyCapex": 92.75,
+      "feederCapex": 0,
+      "footMaintenance": 0.23,
+      "skyMaintenance": 2.31875,
+      "feederMaintenance": 0,
+      "feederOperating": 0,
+      "maintenance": 2.54875,
+      "annualOpex": 2.54875,
+      "personMinutes": 905207.6487489049,
+      "totalTrips": 15487.99999999996,
+      "conservation": 2.546585164964199e-11,
+      "matched": 37.01364913914551,
+      "shopping": {
+        "total": 4956.159999999996,
+        "rail": 2396.1737480289025,
+        "minutes": 293093.2732791008
+      },
+      "links": [
+        {
+          "n": "Inorbit Mall",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 6.5,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 6.5
+          }
+        },
+        {
+          "n": "Sarath City Mall",
+          "s": "Kothaguda / Sarath City",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 5.166666666666667,
+            "f": 0,
+            "km": 0.35,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 5.166666666666667
+          }
+        },
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 6.5,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 6.5
+          }
+        },
+        {
+          "n": "Skyview entrance",
+          "s": "Niloufer / Skyview",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 5.166666666666667,
+            "f": 0,
+            "km": 0.35,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 5.166666666666667
+          }
+        },
+        {
+          "n": "DLF entrance",
+          "s": "DLF Cyber City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 6.5,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 6.5
+          }
+        },
+        {
+          "n": "HCU campus destination",
+          "s": "HCU Main Gate",
+          "km": 1.4,
+          "sky": false,
+          "access": {
+            "t": 19.666666666666668,
+            "f": 0,
+            "km": 1.4,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 19.666666666666668
+          }
+        },
+        {
+          "n": "IIIT campus destination",
+          "s": "IIIT Junction",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 7.833333333333334,
+            "f": 0,
+            "km": 0.55,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7.833333333333334
+          }
+        },
+        {
+          "n": "Financial District offices",
+          "s": "Financial District",
+          "km": 1.2,
+          "sky": false,
+          "access": {
+            "t": 17,
+            "f": 0,
+            "km": 1.2,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 17
+          }
+        },
+        {
+          "n": "Knowledge City offices",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 7.833333333333334,
+            "f": 0,
+            "km": 0.55,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7.833333333333334
+          }
+        }
+      ],
+      "deltaMetro": 198.23516763893167,
+      "meanMinutesSaved": 0.1757685601505372,
+      "personHoursSaved": 45.37172432685814,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 104.25,
+          "privateCapex": 0,
+          "publicCapex": 104.25,
+          "annualProjectOpex": 2.54875,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 2.54875
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 104.25,
+          "privateCapex": 23.1875,
+          "publicCapex": 81.0625,
+          "annualProjectOpex": 2.54875,
+          "privateAnnualOpex": 0.5796875,
+          "publicAnnualOpex": 1.9690625000000002
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 104.25,
+          "privateCapex": 46.375,
+          "publicCapex": 57.875,
+          "annualProjectOpex": 2.54875,
+          "privateAnnualOpex": 1.159375,
+          "publicAnnualOpex": 1.389375
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 104.25,
+          "privateCapex": 69.5625,
+          "publicCapex": 34.6875,
+          "annualProjectOpex": 2.54875,
+          "privateAnnualOpex": 1.7390625,
+          "publicAnnualOpex": 0.8096875000000001
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 104.25,
+          "privateCapex": 92.75,
+          "publicCapex": 11.5,
+          "annualProjectOpex": 2.54875,
+          "privateAnnualOpex": 2.31875,
+          "publicAnnualOpex": 0.22999999999999998
+        }
+      ]
+    },
+    {
+      "network": "Phase IV",
+      "period": "Weekend evening",
+      "scenario": "Skywalks + feeders",
+      "metro": 8051.781225299184,
+      "avgTime": 58.31519481998984,
+      "job60": 34.421100675205345,
+      "roadHr": 3879.3982013054224,
+      "auto": 4.843575767541623,
+      "private": 6582.867187343259,
+      "feederRoad": 26.745698717965972,
+      "access5": 0,
+      "access10": 7,
+      "eligible": 9,
+      "capex": 108.25,
+      "footCapex": 11.5,
+      "skyCapex": 92.75,
+      "feederCapex": 4,
+      "footMaintenance": 0.23,
+      "skyMaintenance": 2.31875,
+      "feederMaintenance": 0.6,
+      "feederOperating": 1.2045,
+      "maintenance": 3.14875,
+      "annualOpex": 4.35325,
+      "personMinutes": 903185.7373720004,
+      "totalTrips": 15487.99999999996,
+      "conservation": 3.092281986027956e-11,
+      "matched": 37.01364913914551,
+      "shopping": {
+        "total": 4956.159999999996,
+        "rail": 2396.1737480289025,
+        "minutes": 293093.2732791008
+      },
+      "links": [
+        {
+          "n": "Inorbit Mall",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 6.5,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 6.5
+          }
+        },
+        {
+          "n": "Sarath City Mall",
+          "s": "Kothaguda / Sarath City",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 5.166666666666667,
+            "f": 0,
+            "km": 0.35,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 5.166666666666667
+          }
+        },
+        {
+          "n": "IKEA entrance",
+          "s": "Raidurg / IKEA",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 6.5,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 6.5
+          }
+        },
+        {
+          "n": "Skyview entrance",
+          "s": "Niloufer / Skyview",
+          "km": 0.35,
+          "sky": true,
+          "access": {
+            "t": 5.166666666666667,
+            "f": 0,
+            "km": 0.35,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 5.166666666666667
+          }
+        },
+        {
+          "n": "DLF entrance",
+          "s": "DLF Cyber City",
+          "km": 0.45,
+          "sky": true,
+          "access": {
+            "t": 6.5,
+            "f": 0,
+            "km": 0.45,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 6.5
+          }
+        },
+        {
+          "n": "HCU campus destination",
+          "s": "HCU Main Gate",
+          "km": 1.4,
+          "sky": false,
+          "access": {
+            "t": 9.6,
+            "f": 5,
+            "km": 1.4,
+            "occ": 20,
+            "drive": 5.6,
+            "mode": "bus",
+            "gen": 12.6
+          }
+        },
+        {
+          "n": "IIIT campus destination",
+          "s": "IIIT Junction",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 7.833333333333334,
+            "f": 0,
+            "km": 0.55,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7.833333333333334
+          }
+        },
+        {
+          "n": "Financial District offices",
+          "s": "Financial District",
+          "km": 1.2,
+          "sky": false,
+          "access": {
+            "t": 8.8,
+            "f": 5,
+            "km": 1.2,
+            "occ": 20,
+            "drive": 4.8,
+            "mode": "bus",
+            "gen": 11.8
+          }
+        },
+        {
+          "n": "Knowledge City offices",
+          "s": "Galaxy / Knowledge City",
+          "km": 0.55,
+          "sky": true,
+          "access": {
+            "t": 7.833333333333334,
+            "f": 0,
+            "km": 0.55,
+            "occ": 0,
+            "drive": 0,
+            "mode": "walk",
+            "gen": 7.833333333333334
+          }
+        }
+      ],
+      "deltaMetro": 252.1537731919807,
+      "meanMinutesSaved": 0.306315524051918,
+      "personHoursSaved": 79.0702472752678,
+      "costShares": [
+        {
+          "privatePct": 0,
+          "projectCapex": 108.25,
+          "privateCapex": 0,
+          "publicCapex": 108.25,
+          "annualProjectOpex": 4.35325,
+          "privateAnnualOpex": 0,
+          "publicAnnualOpex": 4.35325
+        },
+        {
+          "privatePct": 25,
+          "projectCapex": 108.25,
+          "privateCapex": 23.1875,
+          "publicCapex": 85.0625,
+          "annualProjectOpex": 4.35325,
+          "privateAnnualOpex": 0.5796875,
+          "publicAnnualOpex": 3.7735625
+        },
+        {
+          "privatePct": 50,
+          "projectCapex": 108.25,
+          "privateCapex": 46.375,
+          "publicCapex": 61.875,
+          "annualProjectOpex": 4.35325,
+          "privateAnnualOpex": 1.159375,
+          "publicAnnualOpex": 3.1938750000000002
+        },
+        {
+          "privatePct": 75,
+          "projectCapex": 108.25,
+          "privateCapex": 69.5625,
+          "publicCapex": 38.6875,
+          "annualProjectOpex": 4.35325,
+          "privateAnnualOpex": 1.7390625,
+          "publicAnnualOpex": 2.6141875
+        },
+        {
+          "privatePct": 100,
+          "projectCapex": 108.25,
+          "privateCapex": 92.75,
+          "publicCapex": 15.5,
+          "annualProjectOpex": 4.35325,
+          "privateAnnualOpex": 2.31875,
+          "publicAnnualOpex": 2.0345
+        }
+      ]
+    }
+  ],
+  "targets": [
+    [
+      "Inorbit Mall",
+      "Galaxy / Knowledge City",
+      0.45
+    ],
+    [
+      "Sarath City Mall",
+      "Kothaguda / Sarath City",
+      0.35
+    ],
+    [
+      "IKEA entrance",
+      "Raidurg / IKEA",
+      0.45
+    ],
+    [
+      "Skyview entrance",
+      "Niloufer / Skyview",
+      0.35
+    ],
+    [
+      "DLF entrance",
+      "DLF Cyber City",
+      0.45
+    ],
+    [
+      "HCU campus destination",
+      "HCU Main Gate",
+      1.4
+    ],
+    [
+      "IIIT campus destination",
+      "IIIT Junction",
+      0.55
+    ],
+    [
+      "Financial District offices",
+      "Financial District",
+      1.2
+    ],
+    [
+      "Knowledge City offices",
+      "Galaxy / Knowledge City",
+      0.55
+    ]
+  ],
+  "assumptions": "Illustrative destination offsets and link lengths, not surveyed. Original purpose volumes held fixed; new destination road distances fall back to Haversine × 1.35. Footpath ₹2 cr/km, skywalk ₹25 cr/km + ₹2 cr per link, feeder ₹2 cr per long link; assumed annual maintenance 2%, 2.5%, 15%. Feeder operating expense is illustrative: two vehicles per long link × 250 km/day × 365 days × ₹33/km excluding vehicle maintenance (additional to 15% capital maintenance). No feeder fare revenue credit; no cost or demand assumption altered from v0.3.3 for existing treatments. Existing model uncalibrated. No citywide forecast."
+}
