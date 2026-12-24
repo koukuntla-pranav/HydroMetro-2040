@@ -1,7 +1,6 @@
 # Data provenance, redistribution and attribution
 
-Technical licence review as of 23 December 2026; not a legal opinion. Separate licence scopes apply. The project does not assert copyright over third-party data.
-
+Technical licence review as of 23 December 2026; not a legal opinion. 
 | Item | Classification / scope | Source and rights |
 |---|---|---|
 | Population crop | Estimated 2026: 7,707 valid cells, 7,623 positive, 12,644,504.543 estimated people in a rectangle (77.98–78.78 E, 17.02–17.72 N); 30 arc-second resolution, WGS84 | WorldPop India R2025A v1, DOI [10.5258/SOTON/WP00840](https://doi.org/10.5258/SOTON/WP00840); [dataset record](https://hub.worldpop.org/geodata/summary?id=77680) states CC BY 4.0 for population datasets, with separate ODbL treatment for OSM-derived datasets. This is the population estimate product, clipped and rounded from the 1km grid. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Raw raster not included. |
