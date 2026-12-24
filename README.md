@@ -8,7 +8,7 @@ An independent, open-to-review planning prototype for Hyderabad. **Not an offici
 2. For a local HTTP preview, from the repository root run `python -m http.server 8000`, then open <http://localhost:8000>.
 3. For GitHub Pages, create a repository, upload **the contents** of the ZIP at the root (including `.nojekyll`, `index.html` and `dist/`), commit to `main`, then go to **Settings → Pages → Deploy from a branch → main → / (root) → Save**. No Node server, API key or build step is needed for deployment. [Official GitHub Pages instructions](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 4. Before publishing widely, run the browser checks below and verify the deployed URL. This package is not yet deployed. Browser QA could not be run in the authoring environment: Chromium executable missing and cloud-browser local preview inaccessible. This is a release candidate, not a browser-certified release.
-5. Consider adding a public project contact email for OSM tile policy recommendations and choose a code licence if you want to grant reuse rights; neither a personal email nor an original-code licence has been assumed.
+
 
 ## What changed
 
@@ -26,6 +26,8 @@ An independent, open-to-review planning prototype for Hyderabad. **Not an offici
 - Historical scenario inputs include WorldPop estimated 2026 1km cells and OSRM routed OD distances; not a full link-level traffic network. Employment, demand volume, elasticity, project costs and feeder service are assumptions. Station positions are approximate. No citywide ridership or congestion-relief claim.
 - No raw third-party PDFs, personal data, private routes, credentials, private Site deployment configuration or map tiles included. Data imports stay in browser memory. See data rights file before redistributing.
 
+## License
+The original application code is licensed under MIT. Third-party datasets and embedded data remain subject to their respective licenses. See DATA_LICENSES.md for details.
 ## Reproduce and test
 
 Node 24.x; Python 3 for the simple generated root entry; no runtime npm dependencies. Run from root:
